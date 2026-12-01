@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ArahMasaDepanku — Kenali Minat, Pahami Kemampuan, dan Rencanakan Masa Depanmu</title>
-  <meta name="description" content="Media digital Bimbingan dan Konseling Karier siswa SMA berbasis Teori Holland (RIASEC) dan Teori Perkembangan Karier Super." />
+  <meta name="description"
+    content="Media digital Bimbingan dan Konseling Karier siswa SMA berbasis Teori Holland (RIASEC) dan Teori Perkembangan Karier Super." />
 
   <!-- Google Fonts: Fredoka (Playful Tactile Display) + Nunito (Friendly Legible Body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap"
+    rel="stylesheet" />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -76,7 +80,11 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    h1, h2, h3, h4, .font-display {
+    h1,
+    h2,
+    h3,
+    h4,
+    .font-display {
       font-family: 'Fredoka', system-ui, sans-serif;
     }
 
@@ -93,51 +101,100 @@
     .animate-cloud {
       animation: cloudDrift 46s ease-in-out infinite alternate;
     }
+
     .animate-cloud-slow {
       animation: cloudDriftRev 62s ease-in-out infinite alternate;
     }
+
     @keyframes cloudDrift {
-      0%   { transform: translateX(-24px) translateY(0px); }
-      100% { transform: translateX(48px) translateY(-8px); }
+      0% {
+        transform: translateX(-24px) translateY(0px);
+      }
+
+      100% {
+        transform: translateX(48px) translateY(-8px);
+      }
     }
+
     @keyframes cloudDriftRev {
-      0%   { transform: translateX(30px) translateY(0px); }
-      100% { transform: translateX(-40px) translateY(10px); }
+      0% {
+        transform: translateX(30px) translateY(0px);
+      }
+
+      100% {
+        transform: translateX(-40px) translateY(10px);
+      }
     }
 
     .compass-spin {
       animation: spinSlow 110s linear infinite;
       transform-origin: center;
     }
+
     @keyframes spinSlow {
-      from { transform: rotate(0deg); }
-      to   { transform: rotate(360deg); }
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
     }
 
     .sparkle-twinkle {
       animation: twinkle 3.2s ease-in-out infinite;
     }
+
     @keyframes twinkle {
-      0%, 100% { opacity: 0.25; transform: scale(0.85); }
-      50%      { opacity: 0.95; transform: scale(1.2); }
+
+      0%,
+      100% {
+        opacity: 0.25;
+        transform: scale(0.85);
+      }
+
+      50% {
+        opacity: 0.95;
+        transform: scale(1.2);
+      }
     }
 
     .navi-float {
       animation: naviFloat 3.6s ease-in-out infinite;
     }
+
     @keyframes naviFloat {
-      0%, 100% { transform: translateY(0px); }
-      50%      { transform: translateY(-7px); }
+
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-7px);
+      }
     }
 
     .navi-jump {
       animation: naviJump 0.52s var(--ease-bounce);
     }
+
     @keyframes naviJump {
-      0%   { transform: translateY(0) scale(1); }
-      35%  { transform: translateY(-18px) scale(1.08); }
-      70%  { transform: translateY(2px) scale(0.96); }
-      100% { transform: translateY(0) scale(1); }
+      0% {
+        transform: translateY(0) scale(1);
+      }
+
+      35% {
+        transform: translateY(-18px) scale(1.08);
+      }
+
+      70% {
+        transform: translateY(2px) scale(0.96);
+      }
+
+      100% {
+        transform: translateY(0) scale(1);
+      }
     }
 
     /* --- 2. TACTILE CARDS & 3D BOUNCY BUTTONS --- */
@@ -155,6 +212,7 @@
       box-shadow: 0 6px 0 #D5E8E2;
       transition: transform 0.22s var(--ease-bounce), border-color 0.2s ease, box-shadow 0.22s var(--ease-bounce);
     }
+
     .tactile-card-hover:hover {
       transform: translateY(-4px);
       border-color: #0EA57A;
@@ -169,6 +227,7 @@
       cursor: pointer;
       user-select: none;
     }
+
     .btn-3d:active {
       transform: translateY(3px);
     }
@@ -179,8 +238,14 @@
       border: 2px solid #047857;
       box-shadow: 0 5px 0 #047857;
     }
-    .btn-emerald:hover { background: #059669; }
-    .btn-emerald:active { box-shadow: 0 1px 0 #047857; }
+
+    .btn-emerald:hover {
+      background: #059669;
+    }
+
+    .btn-emerald:active {
+      box-shadow: 0 1px 0 #047857;
+    }
 
     .btn-amber {
       background: #F59E0B;
@@ -188,8 +253,14 @@
       border: 2px solid #C47100;
       box-shadow: 0 5px 0 #C47100;
     }
-    .btn-amber:hover { background: #E68A00; }
-    .btn-amber:active { box-shadow: 0 1px 0 #C47100; }
+
+    .btn-amber:hover {
+      background: #E68A00;
+    }
+
+    .btn-amber:active {
+      box-shadow: 0 1px 0 #C47100;
+    }
 
     .btn-white {
       background: #FFFFFF;
@@ -197,8 +268,15 @@
       border: 2px solid #D5E8E2;
       box-shadow: 0 4px 0 #D5E8E2;
     }
-    .btn-white:hover { background: #E6F9F2; border-color: #0EA57A; }
-    .btn-white:active { box-shadow: 0 1px 0 #D5E8E2; }
+
+    .btn-white:hover {
+      background: #E6F9F2;
+      border-color: #0EA57A;
+    }
+
+    .btn-white:active {
+      box-shadow: 0 1px 0 #D5E8E2;
+    }
 
     .btn-danger {
       background: #FEF2F2;
@@ -206,8 +284,14 @@
       border: 2px solid #FECACA;
       box-shadow: 0 4px 0 #FECACA;
     }
-    .btn-danger:hover { background: #FEE2E2; }
-    .btn-danger:active { box-shadow: 0 1px 0 #FECACA; }
+
+    .btn-danger:hover {
+      background: #FEE2E2;
+    }
+
+    .btn-danger:active {
+      box-shadow: 0 1px 0 #FECACA;
+    }
 
     .tactile-input {
       background: #F6FBF9;
@@ -217,6 +301,7 @@
       font-weight: 600;
       transition: border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
     }
+
     .tactile-input:focus {
       outline: none;
       background: #FFFFFF;
@@ -230,25 +315,58 @@
     }
 
     @keyframes fadeSlideUp {
-      from { opacity: 0; transform: translateY(14px); }
-      to   { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
+
     .fade-slide-up {
       animation: fadeSlideUp 0.34s var(--ease-smooth) both;
     }
 
     /* Print styling for Paspor Masa Depan */
     @media print {
-      body { background: #FFFFFF !important; }
-      .scenic-bg, #confettiCanvas, header, aside, nav, footer, .no-print, #toastStack, #authModal, #genericModal, #confirmModal {
+      body {
+        background: #FFFFFF !important;
+      }
+
+      .scenic-bg,
+      #confettiCanvas,
+      header,
+      aside,
+      nav,
+      footer,
+      .no-print,
+      #toastStack,
+      #authModal,
+      #genericModal,
+      #confirmModal {
         display: none !important;
       }
-      #studentShell { display: block !important; }
-      #studentMain { max-width: 100% !important; padding: 0 !important; }
-      #passportCard { box-shadow: none !important; border: 2px solid #D5E8E2 !important; }
+
+      #studentShell {
+        display: block !important;
+      }
+
+      #studentMain {
+        max-width: 100% !important;
+        padding: 0 !important;
+      }
+
+      #passportCard {
+        box-shadow: none !important;
+        border: 2px solid #D5E8E2 !important;
+      }
     }
   </style>
 </head>
+
 <body class="min-h-screen flex flex-col">
 
   <!-- =========================================================================
@@ -256,39 +374,51 @@
        ========================================================================= -->
   <div class="scenic-bg" aria-hidden="true">
     <!-- 3 Drifting White Clouds -->
-    <svg class="animate-cloud absolute top-16 left-[5%] w-40 h-20 text-white opacity-90" viewBox="0 0 200 100" fill="currentColor">
-      <path d="M40 80 H165 C182 80 192 68 190 54 C188 41 176 34 162 36 C156 18 138 8 118 12 C102 15 90 25 84 38 C70 32 52 38 46 52 C32 52 22 62 24 72 C25 77 32 80 40 80 Z"/>
+    <svg class="animate-cloud absolute top-16 left-[5%] w-40 h-20 text-white opacity-90" viewBox="0 0 200 100"
+      fill="currentColor">
+      <path
+        d="M40 80 H165 C182 80 192 68 190 54 C188 41 176 34 162 36 C156 18 138 8 118 12 C102 15 90 25 84 38 C70 32 52 38 46 52 C32 52 22 62 24 72 C25 77 32 80 40 80 Z" />
     </svg>
-    <svg class="animate-cloud-slow absolute top-32 right-[12%] w-48 h-24 text-white opacity-80" viewBox="0 0 200 100" fill="currentColor">
-      <path d="M40 80 H165 C182 80 192 68 190 54 C188 41 176 34 162 36 C156 18 138 8 118 12 C102 15 90 25 84 38 C70 32 52 38 46 52 C32 52 22 62 24 72 C25 77 32 80 40 80 Z"/>
+    <svg class="animate-cloud-slow absolute top-32 right-[12%] w-48 h-24 text-white opacity-80" viewBox="0 0 200 100"
+      fill="currentColor">
+      <path
+        d="M40 80 H165 C182 80 192 68 190 54 C188 41 176 34 162 36 C156 18 138 8 118 12 C102 15 90 25 84 38 C70 32 52 38 46 52 C32 52 22 62 24 72 C25 77 32 80 40 80 Z" />
     </svg>
-    <svg class="animate-cloud absolute top-[48%] left-[72%] w-36 h-18 text-white opacity-65" viewBox="0 0 200 100" fill="currentColor">
-      <path d="M40 80 H165 C182 80 192 68 190 54 C188 41 176 34 162 36 C156 18 138 8 118 12 C102 15 90 25 84 38 C70 32 52 38 46 52 C32 52 22 62 24 72 C25 77 32 80 40 80 Z"/>
+    <svg class="animate-cloud absolute top-[48%] left-[72%] w-36 h-18 text-white opacity-65" viewBox="0 0 200 100"
+      fill="currentColor">
+      <path
+        d="M40 80 H165 C182 80 192 68 190 54 C188 41 176 34 162 36 C156 18 138 8 118 12 C102 15 90 25 84 38 C70 32 52 38 46 52 C32 52 22 62 24 72 C25 77 32 80 40 80 Z" />
     </svg>
 
     <!-- Slowly Rotating Giant Compass Watermark (Top-Right) -->
-    <svg class="compass-spin absolute -top-28 -right-28 w-[420px] h-[420px] opacity-[0.08] text-emeraldPop-500" viewBox="0 0 300 300" fill="none">
-      <circle cx="150" cy="150" r="134" stroke="currentColor" stroke-width="2" stroke-dasharray="8 8"/>
-      <circle cx="150" cy="150" r="96" stroke="currentColor" stroke-width="1.5"/>
-      <path d="M150 18 L158 150 L150 282 L142 150 Z" fill="currentColor" opacity="0.45"/>
-      <path d="M18 150 L150 142 L282 150 L150 158 Z" fill="currentColor" opacity="0.45"/>
+    <svg class="compass-spin absolute -top-28 -right-28 w-[420px] h-[420px] opacity-[0.08] text-emeraldPop-500"
+      viewBox="0 0 300 300" fill="none">
+      <circle cx="150" cy="150" r="134" stroke="currentColor" stroke-width="2" stroke-dasharray="8 8" />
+      <circle cx="150" cy="150" r="96" stroke="currentColor" stroke-width="1.5" />
+      <path d="M150 18 L158 150 L150 282 L142 150 Z" fill="currentColor" opacity="0.45" />
+      <path d="M18 150 L150 142 L282 150 L150 158 Z" fill="currentColor" opacity="0.45" />
     </svg>
 
     <!-- Twinkling Amber Sparkles -->
-    <svg class="sparkle-twinkle absolute top-28 left-[32%] w-5 h-5 text-amberPop-500" style="animation-delay:0.2s" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z"/>
+    <svg class="sparkle-twinkle absolute top-28 left-[32%] w-5 h-5 text-amberPop-500" style="animation-delay:0.2s"
+      viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z" />
     </svg>
-    <svg class="sparkle-twinkle absolute top-[40%] right-[8%] w-4 h-4 text-amberPop-500" style="animation-delay:1.1s" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z"/>
+    <svg class="sparkle-twinkle absolute top-[40%] right-[8%] w-4 h-4 text-amberPop-500" style="animation-delay:1.1s"
+      viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z" />
     </svg>
-    <svg class="sparkle-twinkle absolute bottom-44 left-[14%] w-4 h-4 text-amberPop-500" style="animation-delay:1.9s" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z"/>
+    <svg class="sparkle-twinkle absolute bottom-44 left-[14%] w-4 h-4 text-amberPop-500" style="animation-delay:1.9s"
+      viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z" />
     </svg>
 
     <!-- 2 Pastel Emerald Hills at Bottom -->
     <svg class="absolute bottom-0 left-0 w-full h-40 sm:h-52" viewBox="0 0 1440 220" preserveAspectRatio="none">
-      <path d="M0,150 C280,85 560,200 880,130 C1140,78 1310,145 1440,120 L1440,220 L0,220 Z" fill="rgba(14, 165, 122, 0.08)"/>
-      <path d="M0,185 C360,135 700,220 1040,162 C1230,130 1360,175 1440,160 L1440,220 L0,220 Z" fill="rgba(14, 165, 122, 0.13)"/>
+      <path d="M0,150 C280,85 560,200 880,130 C1140,78 1310,145 1440,120 L1440,220 L0,220 Z"
+        fill="rgba(14, 165, 122, 0.08)" />
+      <path d="M0,185 C360,135 700,220 1040,162 C1230,130 1360,175 1440,160 L1440,220 L0,220 Z"
+        fill="rgba(14, 165, 122, 0.13)" />
     </svg>
   </div>
 
@@ -308,35 +438,55 @@
     <header class="sticky top-0 z-30 glass-nav">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
         <a href="#beranda" class="flex items-center gap-2.5 shrink-0">
-          <div class="w-10 h-10 rounded-2xl bg-emeraldPop-500 text-white border-2 border-emeraldPop-700 shadow-[0_3px_0_#047857] flex items-center justify-center" data-compass-logo></div>
+          <div
+            class="w-10 h-10 rounded-2xl bg-emeraldPop-500 text-white border-2 border-emeraldPop-700 shadow-[0_3px_0_#047857] flex items-center justify-center"
+            data-compass-logo></div>
           <div>
             <div class="font-display font-bold text-lg leading-none text-ocean-900">ArahMasaDepanku</div>
-            <div class="text-[11px] font-bold text-emeraldPop-600 hidden sm:block">Eksplorasi Minat &amp; Karier SMA</div>
+            <div class="text-[11px] font-bold text-emeraldPop-600 hidden sm:block">Eksplorasi Minat &amp; Karier SMA
+            </div>
           </div>
         </a>
 
         <nav class="hidden lg:flex items-center gap-1" aria-label="Navigasi Utama">
-          <a href="#beranda" class="px-3.5 py-2 rounded-xl font-display text-sm font-semibold text-ocean-900 hover:bg-emeraldPop-50 transition">Beranda</a>
-          <a href="#tentang" class="px-3.5 py-2 rounded-xl font-display text-sm font-semibold text-ocean-500 hover:text-ocean-900 hover:bg-emeraldPop-50 transition">Tentang</a>
-          <a href="#fitur" class="px-3.5 py-2 rounded-xl font-display text-sm font-semibold text-ocean-500 hover:text-ocean-900 hover:bg-emeraldPop-50 transition">5 Fitur Utama</a>
+          <a href="#beranda"
+            class="px-3.5 py-2 rounded-xl font-display text-sm font-semibold text-ocean-900 hover:bg-emeraldPop-50 transition">Beranda</a>
+          <a href="#tentang"
+            class="px-3.5 py-2 rounded-xl font-display text-sm font-semibold text-ocean-500 hover:text-ocean-900 hover:bg-emeraldPop-50 transition">Tentang</a>
+          <a href="#fitur"
+            class="px-3.5 py-2 rounded-xl font-display text-sm font-semibold text-ocean-500 hover:text-ocean-900 hover:bg-emeraldPop-50 transition">5
+            Fitur Utama</a>
         </nav>
 
         <div class="flex items-center gap-2.5">
-          <div class="db-status-badge hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border-2 border-canvas-border text-[11px] font-bold text-ocean-500">
+          <div
+            class="db-status-badge hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border-2 border-canvas-border text-[11px] font-bold text-ocean-500">
             <span class="w-2 h-2 rounded-full bg-amberPop-500"></span>
             <span>Mode Lokal</span>
           </div>
-          <button onclick="openAuthModal('siswa')" class="btn-3d btn-amber px-4 sm:px-5 py-2 text-xs sm:text-sm">Masuk / Akses</button>
-          <button onclick="document.getElementById('landingMobileNav').classList.toggle('hidden')" class="lg:hidden w-10 h-10 rounded-xl border-2 border-canvas-border bg-white flex items-center justify-center text-ocean-900" aria-label="Menu">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <button onclick="openAuthModal('siswa')" class="btn-3d btn-amber px-4 sm:px-5 py-2 text-xs sm:text-sm">Masuk /
+            Akses</button>
+          <button onclick="document.getElementById('landingMobileNav').classList.toggle('hidden')"
+            class="lg:hidden w-10 h-10 rounded-xl border-2 border-canvas-border bg-white flex items-center justify-center text-ocean-900"
+            aria-label="Menu">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
           </button>
         </div>
       </div>
 
-      <div id="landingMobileNav" class="hidden lg:hidden px-4 pb-3 pt-1 border-t-2 border-canvas-border bg-white space-y-1">
-        <a href="#beranda" onclick="this.parentElement.classList.add('hidden')" class="block px-3 py-2 rounded-xl font-display text-sm font-semibold text-ocean-900 hover:bg-emeraldPop-50">Beranda</a>
-        <a href="#tentang" onclick="this.parentElement.classList.add('hidden')" class="block px-3 py-2 rounded-xl font-display text-sm font-semibold text-ocean-900 hover:bg-emeraldPop-50">Tentang</a>
-        <a href="#fitur" onclick="this.parentElement.classList.add('hidden')" class="block px-3 py-2 rounded-xl font-display text-sm font-semibold text-ocean-900 hover:bg-emeraldPop-50">5 Fitur Utama</a>
+      <div id="landingMobileNav"
+        class="hidden lg:hidden px-4 pb-3 pt-1 border-t-2 border-canvas-border bg-white space-y-1">
+        <a href="#beranda" onclick="this.parentElement.classList.add('hidden')"
+          class="block px-3 py-2 rounded-xl font-display text-sm font-semibold text-ocean-900 hover:bg-emeraldPop-50">Beranda</a>
+        <a href="#tentang" onclick="this.parentElement.classList.add('hidden')"
+          class="block px-3 py-2 rounded-xl font-display text-sm font-semibold text-ocean-900 hover:bg-emeraldPop-50">Tentang</a>
+        <a href="#fitur" onclick="this.parentElement.classList.add('hidden')"
+          class="block px-3 py-2 rounded-xl font-display text-sm font-semibold text-ocean-900 hover:bg-emeraldPop-50">5
+          Fitur Utama</a>
       </div>
     </header>
 
@@ -344,7 +494,8 @@
       <!-- 1. HERO SECTION (KIRI RATA KIRI, KANAN PANGGUNG INTERAKTIF NAVI + RIASEC) -->
       <section id="beranda" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
         <div class="lg:col-span-6 space-y-5 text-left fade-slide-up">
-          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emeraldPop-50 border-2 border-emeraldPop-200 text-emeraldPop-700 font-display text-xs font-semibold tracking-wide">
+          <div
+            class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emeraldPop-50 border-2 border-emeraldPop-200 text-emeraldPop-700 font-display text-xs font-semibold tracking-wide">
             <span class="w-2.5 h-2.5 rounded-full bg-amberPop-500"></span>
             <span>MEDIA DIGITAL BK KARIER SMA</span>
           </div>
@@ -354,11 +505,14 @@
           </h1>
 
           <p class="text-sm sm:text-base text-ocean-500 font-semibold leading-relaxed max-w-xl">
-            Platform eksplorasi karier seru dan terarah khusus siswa SMA kelas X–XII. Temukan kecenderungan minat <strong>RIASEC</strong>, petakan potensi diri, jelajahi 5 rumpun karier, dan susun langkah awal bersama Guru BK.
+            Platform eksplorasi karier seru dan terarah khusus siswa SMA kelas X–XII. Temukan kecenderungan minat
+            <strong>RIASEC</strong>, petakan potensi diri, jelajahi 5 rumpun karier, dan susun langkah awal bersama Guru
+            BK.
           </p>
 
           <div class="flex flex-wrap items-center gap-3.5 pt-1">
-            <button onclick="openAuthModal('siswa')" class="btn-3d btn-emerald px-6 py-3.5 text-sm sm:text-base inline-flex items-center gap-2">
+            <button onclick="openAuthModal('siswa')"
+              class="btn-3d btn-emerald px-6 py-3.5 text-sm sm:text-base inline-flex items-center gap-2">
               <span>Mulai Eksplorasi</span>
               <span>→</span>
             </button>
@@ -369,8 +523,12 @@
 
           <div class="flex flex-wrap gap-2 pt-1 text-xs font-bold text-ocean-700">
             <span class="px-3.5 py-1.5 rounded-full bg-white border-2 border-canvas-border">7 Langkah Seru + XP</span>
-            <span class="px-3.5 py-1.5 rounded-full bg-amberPop-50 border-2 border-amberPop-200 text-amberPop-700">Non-Diagnostik &amp; Aman</span>
-            <span class="px-3.5 py-1.5 rounded-full bg-emeraldPop-50 border-2 border-emeraldPop-200 text-emeraldPop-700">Paspor Masa Depan PDF</span>
+            <span
+              class="px-3.5 py-1.5 rounded-full bg-amberPop-50 border-2 border-amberPop-200 text-amberPop-700">Non-Diagnostik
+              &amp; Aman</span>
+            <span
+              class="px-3.5 py-1.5 rounded-full bg-emeraldPop-50 border-2 border-emeraldPop-200 text-emeraldPop-700">Paspor
+              Masa Depan PDF</span>
           </div>
         </div>
 
@@ -378,23 +536,39 @@
         <div class="lg:col-span-6 fade-slide-up" style="animation-delay:0.08s">
           <div class="tactile-card p-5 sm:p-6 space-y-5 relative overflow-hidden">
             <div class="flex items-center justify-between gap-2">
-              <span class="px-3 py-1 rounded-full bg-amberPop-50 border-2 border-amberPop-200 text-amberPop-700 font-display text-xs font-semibold">Klik NAVI atau Pilih R-I-A-S-E-C!</span>
+              <span
+                class="px-3 py-1 rounded-full bg-amberPop-50 border-2 border-amberPop-200 text-amberPop-700 font-display text-xs font-semibold">Klik
+                NAVI atau Pilih R-I-A-S-E-C!</span>
               <span class="text-xs font-bold text-emeraldPop-600">Kompas Interaktif</span>
             </div>
 
             <!-- Panggung NAVI -->
-            <div class="rounded-3xl bg-emeraldPop-50/75 border-2 border-emeraldPop-100 p-5 flex flex-col sm:flex-row items-center gap-5 relative">
-              <button type="button" id="heroNaviBtn" onclick="pokeHeroNavi()" class="relative w-32 h-32 shrink-0 cursor-pointer focus:outline-none group" aria-label="Sapa Maskot NAVI">
-                <div id="heroNaviSparkles" class="pointer-events-none absolute -inset-2 opacity-0 transition-opacity duration-300">
-                  <svg class="absolute top-0 left-1 w-5 h-5 text-amberPop-500" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z"/></svg>
-                  <svg class="absolute top-2 right-0 w-4 h-4 text-emeraldPop-500" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z"/></svg>
-                  <svg class="absolute bottom-1 right-2 w-4 h-4 text-amberPop-500" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z"/></svg>
+            <div
+              class="rounded-3xl bg-emeraldPop-50/75 border-2 border-emeraldPop-100 p-5 flex flex-col sm:flex-row items-center gap-5 relative">
+              <button type="button" id="heroNaviBtn" onclick="pokeHeroNavi()"
+                class="relative w-32 h-32 shrink-0 cursor-pointer focus:outline-none group"
+                aria-label="Sapa Maskot NAVI">
+                <div id="heroNaviSparkles"
+                  class="pointer-events-none absolute -inset-2 opacity-0 transition-opacity duration-300">
+                  <svg class="absolute top-0 left-1 w-5 h-5 text-amberPop-500" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z" />
+                  </svg>
+                  <svg class="absolute top-2 right-0 w-4 h-4 text-emeraldPop-500" viewBox="0 0 24 24"
+                    fill="currentColor">
+                    <path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z" />
+                  </svg>
+                  <svg class="absolute bottom-1 right-2 w-4 h-4 text-amberPop-500" viewBox="0 0 24 24"
+                    fill="currentColor">
+                    <path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z" />
+                  </svg>
                 </div>
                 <div id="heroNaviWrap" class="w-full h-full navi-float"></div>
               </button>
 
               <div class="flex-1 space-y-2 text-center sm:text-left">
-                <div class="inline-block px-3 py-0.5 rounded-full bg-white border-2 border-emeraldPop-200 font-display text-xs font-bold text-emeraldPop-700">NAVI · Sahabat Kompasmu</div>
+                <div
+                  class="inline-block px-3 py-0.5 rounded-full bg-white border-2 border-emeraldPop-200 font-display text-xs font-bold text-emeraldPop-700">
+                  NAVI · Sahabat Kompasmu</div>
                 <div class="rounded-2xl bg-white border-2 border-canvas-border p-3.5 shadow-xs">
                   <p id="heroNaviSpeech" class="text-xs sm:text-sm font-bold text-ocean-900 leading-snug">
                     Halo! Aku NAVI. Klik aku untuk semangat baru, atau pilih huruf R-I-A-S-E-C di bawah!
@@ -405,16 +579,23 @@
 
             <!-- 6 Tombol Interaktif R-I-A-S-E-C -->
             <div class="grid grid-cols-6 gap-2">
-              <button type="button" onclick="selectHeroRiasec('R')" data-hero-r="R" class="hero-r-btn btn-3d py-2.5 text-sm sm:text-base">R</button>
-              <button type="button" onclick="selectHeroRiasec('I')" data-hero-r="I" class="hero-r-btn btn-3d py-2.5 text-sm sm:text-base">I</button>
-              <button type="button" onclick="selectHeroRiasec('A')" data-hero-r="A" class="hero-r-btn btn-3d py-2.5 text-sm sm:text-base">A</button>
-              <button type="button" onclick="selectHeroRiasec('S')" data-hero-r="S" class="hero-r-btn btn-3d py-2.5 text-sm sm:text-base">S</button>
-              <button type="button" onclick="selectHeroRiasec('E')" data-hero-r="E" class="hero-r-btn btn-3d py-2.5 text-sm sm:text-base">E</button>
-              <button type="button" onclick="selectHeroRiasec('C')" data-hero-r="C" class="hero-r-btn btn-3d py-2.5 text-sm sm:text-base">C</button>
+              <button type="button" onclick="selectHeroRiasec('R')" data-hero-r="R"
+                class="hero-r-btn btn-3d py-2.5 text-sm sm:text-base">R</button>
+              <button type="button" onclick="selectHeroRiasec('I')" data-hero-r="I"
+                class="hero-r-btn btn-3d py-2.5 text-sm sm:text-base">I</button>
+              <button type="button" onclick="selectHeroRiasec('A')" data-hero-r="A"
+                class="hero-r-btn btn-3d py-2.5 text-sm sm:text-base">A</button>
+              <button type="button" onclick="selectHeroRiasec('S')" data-hero-r="S"
+                class="hero-r-btn btn-3d py-2.5 text-sm sm:text-base">S</button>
+              <button type="button" onclick="selectHeroRiasec('E')" data-hero-r="E"
+                class="hero-r-btn btn-3d py-2.5 text-sm sm:text-base">E</button>
+              <button type="button" onclick="selectHeroRiasec('C')" data-hero-r="C"
+                class="hero-r-btn btn-3d py-2.5 text-sm sm:text-base">C</button>
             </div>
 
             <!-- Pratinjau Dimensi Minat -->
-            <div id="heroRiasecCard" class="rounded-2xl bg-amberPop-50/75 border-2 border-amberPop-200 p-4 space-y-1.5"></div>
+            <div id="heroRiasecCard" class="rounded-2xl bg-amberPop-50/75 border-2 border-amberPop-200 p-4 space-y-1.5">
+            </div>
           </div>
         </div>
       </section>
@@ -423,35 +604,48 @@
       <section id="tentang" class="scroll-mt-24 space-y-6">
         <div class="tactile-card p-6 sm:p-8 space-y-6">
           <div class="max-w-3xl space-y-2">
-            <span class="inline-block px-3.5 py-1 rounded-full bg-emeraldPop-50 border-2 border-emeraldPop-200 text-emeraldPop-700 font-display text-xs font-semibold">Landasan Teori &amp; Etika</span>
+            <span
+              class="inline-block px-3.5 py-1 rounded-full bg-emeraldPop-50 border-2 border-emeraldPop-200 text-emeraldPop-700 font-display text-xs font-semibold">Landasan
+              Teori &amp; Etika</span>
             <h2 class="font-display text-2xl sm:text-3xl font-bold text-ocean-900">Mengapa ArahMasaDepanku Hadir?</h2>
             <p class="text-sm sm:text-base text-ocean-500 font-semibold leading-relaxed">
-              Menggabungkan <strong>Teori Pilihan Vokasional Holland (RIASEC)</strong> dan <strong>Teori Perkembangan Karier Super</strong>, ArahMasaDepanku membantu siswa SMA kelas X–XII mengeksplorasi minat, mengenali kemampuan, dan membandingkan alternatif masa depan secara bertahap.
+              Menggabungkan <strong>Teori Pilihan Vokasional Holland (RIASEC)</strong> dan <strong>Teori Perkembangan
+                Karier Super</strong>, ArahMasaDepanku membantu siswa SMA kelas X–XII mengeksplorasi minat, mengenali
+              kemampuan, dan membandingkan alternatif masa depan secara bertahap.
             </p>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
             <div class="rounded-2xl bg-emeraldPop-50 border-2 border-emeraldPop-200 p-5 space-y-2">
-              <div class="w-11 h-11 rounded-2xl bg-emeraldPop-500 text-white font-display font-bold text-lg flex items-center justify-center shadow-[0_3px_0_#047857]">01</div>
+              <div
+                class="w-11 h-11 rounded-2xl bg-emeraldPop-500 text-white font-display font-bold text-lg flex items-center justify-center shadow-[0_3px_0_#047857]">
+                01</div>
               <h3 class="font-display text-lg font-bold text-ocean-900">Bukan Tes Psikologi Mutlak</h3>
               <p class="text-xs sm:text-sm text-ocean-500 font-semibold leading-relaxed">
-                Hasil refleksi adalah cermin pengenalan diri awal, bukan diagnosis atau penentu otomatis jurusan dan pekerjaan.
+                Hasil refleksi adalah cermin pengenalan diri awal, bukan diagnosis atau penentu otomatis jurusan dan
+                pekerjaan.
               </p>
             </div>
 
             <div class="rounded-2xl bg-amberPop-50 border-2 border-amberPop-200 p-5 space-y-2">
-              <div class="w-11 h-11 rounded-2xl bg-amberPop-500 text-white font-display font-bold text-lg flex items-center justify-center shadow-[0_3px_0_#C47100]">02</div>
+              <div
+                class="w-11 h-11 rounded-2xl bg-amberPop-500 text-white font-display font-bold text-lg flex items-center justify-center shadow-[0_3px_0_#C47100]">
+                02</div>
               <h3 class="font-display text-lg font-bold text-ocean-900">Privasi Terjaga (UU No. 27/2022)</h3>
               <p class="text-xs sm:text-sm text-ocean-500 font-semibold leading-relaxed">
-                Menerapkan prinsip minimisasi data pribadi (cukup inisial/nama panggilan) sesuai pedoman etika ASCA &amp; UU PDP.
+                Menerapkan prinsip minimisasi data pribadi (cukup inisial/nama panggilan) sesuai pedoman etika ASCA
+                &amp; UU PDP.
               </p>
             </div>
 
             <div class="rounded-2xl bg-emeraldPop-50 border-2 border-emeraldPop-200 p-5 space-y-2">
-              <div class="w-11 h-11 rounded-2xl bg-ocean-900 text-white font-display font-bold text-lg flex items-center justify-center shadow-[0_3px_0_#071722]">03</div>
+              <div
+                class="w-11 h-11 rounded-2xl bg-ocean-900 text-white font-display font-bold text-lg flex items-center justify-center shadow-[0_3px_0_#071722]">
+                03</div>
               <h3 class="font-display text-lg font-bold text-ocean-900">Terhubung Pendampingan Guru BK</h3>
               <p class="text-xs sm:text-sm text-ocean-500 font-semibold leading-relaxed">
-                Rangkuman <strong>Paspor Masa Depan</strong> siap dicetak PDF dan didiskusikan langsung dengan Guru BK sekolahmu.
+                Rangkuman <strong>Paspor Masa Depan</strong> siap dicetak PDF dan didiskusikan langsung dengan Guru BK
+                sekolahmu.
               </p>
             </div>
           </div>
@@ -461,53 +655,76 @@
       <!-- 3. BAGIAN #FITUR: 5 FITUR UTAMA ARAHMASADEPANKU -->
       <section id="fitur" class="scroll-mt-24 space-y-6">
         <div class="text-center max-w-2xl mx-auto space-y-2">
-          <span class="inline-block px-3.5 py-1 rounded-full bg-amberPop-50 border-2 border-amberPop-200 text-amberPop-700 font-display text-xs font-semibold">Perjalanan Eksplorasi</span>
+          <span
+            class="inline-block px-3.5 py-1 rounded-full bg-amberPop-50 border-2 border-amberPop-200 text-amberPop-700 font-display text-xs font-semibold">Perjalanan
+            Eksplorasi</span>
           <h2 class="font-display text-2xl sm:text-3xl font-bold text-ocean-900">5 Fitur Utama ArahMasaDepanku</h2>
-          <p class="text-sm text-ocean-500 font-semibold">Klik fitur mana saja di bawah untuk masuk dan memulai petualangan kariermu!</p>
+          <p class="text-sm text-ocean-500 font-semibold">Klik fitur mana saja di bawah untuk masuk dan memulai
+            petualangan kariermu!</p>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-          <div onclick="openAuthModal('siswa')" role="button" tabindex="0" class="tactile-card tactile-card-hover p-5 flex flex-col justify-between gap-4 cursor-pointer">
+          <div onclick="openAuthModal('siswa')" role="button" tabindex="0"
+            class="tactile-card tactile-card-hover p-5 flex flex-col justify-between gap-4 cursor-pointer">
             <div class="space-y-3">
-              <div class="w-12 h-12 rounded-2xl bg-emeraldPop-500 text-white font-display font-bold text-lg flex items-center justify-center shadow-[0_4px_0_#047857]">1</div>
+              <div
+                class="w-12 h-12 rounded-2xl bg-emeraldPop-500 text-white font-display font-bold text-lg flex items-center justify-center shadow-[0_4px_0_#047857]">
+                1</div>
               <h3 class="font-display text-base font-bold text-ocean-900">Kenali Minat RIASEC</h3>
-              <p class="text-xs text-ocean-500 font-semibold leading-relaxed">12 pernyataan refleksi + Grafik Radar Hexagon real-time.</p>
+              <p class="text-xs text-ocean-500 font-semibold leading-relaxed">12 pernyataan refleksi + Grafik Radar
+                Hexagon real-time.</p>
             </div>
             <span class="font-display text-xs font-bold text-emeraldPop-600">Buka Fitur →</span>
           </div>
 
-          <div onclick="openAuthModal('siswa')" role="button" tabindex="0" class="tactile-card tactile-card-hover p-5 flex flex-col justify-between gap-4 cursor-pointer">
+          <div onclick="openAuthModal('siswa')" role="button" tabindex="0"
+            class="tactile-card tactile-card-hover p-5 flex flex-col justify-between gap-4 cursor-pointer">
             <div class="space-y-3">
-              <div class="w-12 h-12 rounded-2xl bg-amberPop-500 text-white font-display font-bold text-lg flex items-center justify-center shadow-[0_4px_0_#C47100]">2</div>
+              <div
+                class="w-12 h-12 rounded-2xl bg-amberPop-500 text-white font-display font-bold text-lg flex items-center justify-center shadow-[0_4px_0_#C47100]">
+                2</div>
               <h3 class="font-display text-base font-bold text-ocean-900">Pahami Kemampuan</h3>
-              <p class="text-xs text-ocean-500 font-semibold leading-relaxed">Petakan kekuatan saat ini, skill target, &amp; nilai pribadimu.</p>
+              <p class="text-xs text-ocean-500 font-semibold leading-relaxed">Petakan kekuatan saat ini, skill target,
+                &amp; nilai pribadimu.</p>
             </div>
             <span class="font-display text-xs font-bold text-amberPop-700">Buka Fitur →</span>
           </div>
 
-          <div onclick="openAuthModal('siswa')" role="button" tabindex="0" class="tactile-card tactile-card-hover p-5 flex flex-col justify-between gap-4 cursor-pointer">
+          <div onclick="openAuthModal('siswa')" role="button" tabindex="0"
+            class="tactile-card tactile-card-hover p-5 flex flex-col justify-between gap-4 cursor-pointer">
             <div class="space-y-3">
-              <div class="w-12 h-12 rounded-2xl bg-emeraldPop-500 text-white font-display font-bold text-lg flex items-center justify-center shadow-[0_4px_0_#047857]">3</div>
+              <div
+                class="w-12 h-12 rounded-2xl bg-emeraldPop-500 text-white font-display font-bold text-lg flex items-center justify-center shadow-[0_4px_0_#047857]">
+                3</div>
               <h3 class="font-display text-base font-bold text-ocean-900">Eksplorasi 5 Rumpun</h3>
-              <p class="text-xs text-ocean-500 font-semibold leading-relaxed">Jelajahi prodi, pekerjaan, tautan resmi &amp; 4 refleksi rumpun.</p>
+              <p class="text-xs text-ocean-500 font-semibold leading-relaxed">Jelajahi prodi, pekerjaan, tautan resmi
+                &amp; 4 refleksi rumpun.</p>
             </div>
             <span class="font-display text-xs font-bold text-emeraldPop-600">Buka Fitur →</span>
           </div>
 
-          <div onclick="openAuthModal('siswa')" role="button" tabindex="0" class="tactile-card tactile-card-hover p-5 flex flex-col justify-between gap-4 cursor-pointer">
+          <div onclick="openAuthModal('siswa')" role="button" tabindex="0"
+            class="tactile-card tactile-card-hover p-5 flex flex-col justify-between gap-4 cursor-pointer">
             <div class="space-y-3">
-              <div class="w-12 h-12 rounded-2xl bg-amberPop-500 text-white font-display font-bold text-lg flex items-center justify-center shadow-[0_4px_0_#C47100]">4</div>
+              <div
+                class="w-12 h-12 rounded-2xl bg-amberPop-500 text-white font-display font-bold text-lg flex items-center justify-center shadow-[0_4px_0_#C47100]">
+                4</div>
               <h3 class="font-display text-base font-bold text-ocean-900">Peta Rencana Masa Depan</h3>
-              <p class="text-xs text-ocean-500 font-semibold leading-relaxed">Bandingkan 2–3 alternatif &amp; checklist aksi 1–3 bulan.</p>
+              <p class="text-xs text-ocean-500 font-semibold leading-relaxed">Bandingkan 2–3 alternatif &amp; checklist
+                aksi 1–3 bulan.</p>
             </div>
             <span class="font-display text-xs font-bold text-amberPop-700">Buka Fitur →</span>
           </div>
 
-          <div onclick="openAuthModal('siswa')" role="button" tabindex="0" class="tactile-card tactile-card-hover p-5 flex flex-col justify-between gap-4 cursor-pointer">
+          <div onclick="openAuthModal('siswa')" role="button" tabindex="0"
+            class="tactile-card tactile-card-hover p-5 flex flex-col justify-between gap-4 cursor-pointer">
             <div class="space-y-3">
-              <div class="w-12 h-12 rounded-2xl bg-ocean-900 text-white font-display font-bold text-lg flex items-center justify-center shadow-[0_4px_0_#071722]">5</div>
+              <div
+                class="w-12 h-12 rounded-2xl bg-ocean-900 text-white font-display font-bold text-lg flex items-center justify-center shadow-[0_4px_0_#071722]">
+                5</div>
               <h3 class="font-display text-base font-bold text-ocean-900">Konsultasi Guru BK</h3>
-              <p class="text-xs text-ocean-500 font-semibold leading-relaxed">Cetak Paspor Masa Depan PDF &amp; terhubung WA Guru BK.</p>
+              <p class="text-xs text-ocean-500 font-semibold leading-relaxed">Cetak Paspor Masa Depan PDF &amp;
+                terhubung WA Guru BK.</p>
             </div>
             <span class="font-display text-xs font-bold text-emeraldPop-600">Buka Fitur →</span>
           </div>
@@ -521,36 +738,46 @@
         <div class="grid grid-cols-1 md:grid-cols-12 gap-5">
           <div class="md:col-span-4 space-y-2.5">
             <div class="flex items-center gap-2.5">
-              <div class="w-10 h-10 rounded-2xl bg-emeraldPop-500 text-white flex items-center justify-center" data-compass-logo></div>
+              <div class="w-10 h-10 rounded-2xl bg-emeraldPop-500 text-white flex items-center justify-center"
+                data-compass-logo></div>
               <span class="font-display font-bold text-xl">ArahMasaDepanku</span>
             </div>
             <p class="text-xs text-emeraldPop-100/90 font-semibold leading-relaxed">
-              Media digital Bimbingan dan Konseling Karier siswa SMA untuk mengenali minat, memahami kemampuan, dan merencanakan masa depan bersama Guru BK.
+              Media digital Bimbingan dan Konseling Karier siswa SMA untuk mengenali minat, memahami kemampuan, dan
+              merencanakan masa depan bersama Guru BK.
             </p>
           </div>
 
           <div class="md:col-span-4 rounded-2xl bg-white/10 border-2 border-emeraldPop-500/40 p-4 space-y-1">
-            <span class="inline-block px-2.5 py-0.5 rounded-full bg-emeraldPop-500 text-white font-display text-[11px] font-semibold">Konsep &amp; Pembimbing BK</span>
+            <span
+              class="inline-block px-2.5 py-0.5 rounded-full bg-emeraldPop-500 text-white font-display text-[11px] font-semibold">Konsep
+              &amp; Pembimbing BK</span>
             <div class="font-display text-base font-bold text-white">Ani Wulandari</div>
-            <div class="text-xs text-emeraldPop-100 font-semibold">Program Studi Bimbingan dan Konseling Pendidikan Islam · UIN Raden Intan Lampung</div>
-            <a href="https://wa.me/6281993022316" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-amberPop-200 hover:text-white pt-1">
+            <div class="text-xs text-emeraldPop-100 font-semibold">Program Studi Bimbingan dan Konseling Pendidikan
+              Islam · UIN Raden Intan Lampung</div>
+            <a href="https://wa.me/6281993022316" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-xs font-bold text-amberPop-200 hover:text-white pt-1">
               <span>Kontak BK: +62 819-9302-2316</span>
               <span>↗</span>
             </a>
           </div>
 
           <div class="md:col-span-4 rounded-2xl bg-white/10 border-2 border-amberPop-500/40 p-4 space-y-1">
-            <span class="inline-block px-2.5 py-0.5 rounded-full bg-amberPop-500 text-white font-display text-[11px] font-semibold">Pengembang Sistem Web</span>
+            <span
+              class="inline-block px-2.5 py-0.5 rounded-full bg-amberPop-500 text-white font-display text-[11px] font-semibold">Pengembang
+              Sistem Web</span>
             <div class="font-display text-base font-bold text-white">Muhammad Syafiqul Falakh</div>
             <div class="text-xs text-emeraldPop-100 font-semibold">Institut Teknologi Sumatera</div>
-            <a href="https://wa.me/6288276204622" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-amberPop-200 hover:text-white pt-1">
+            <a href="https://wa.me/6288276204622" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-xs font-bold text-amberPop-200 hover:text-white pt-1">
               <span>Kontak: 0882-7620-4622</span>
               <span>↗</span>
             </a>
           </div>
         </div>
 
-        <div class="pt-4 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-emeraldPop-100/80 font-semibold">
+        <div
+          class="pt-4 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-emeraldPop-100/80 font-semibold">
           <span>© 2026 ArahMasaDepanku. Hak Cipta Dilindungi.</span>
           <span>Kenali Minat · Pahami Kemampuan · Rencanakan Masa Depanmu</span>
         </div>
@@ -565,25 +792,32 @@
     <header class="sticky top-0 z-30 glass-nav no-print">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
         <div class="flex items-center gap-3">
-          <div id="studentAvatar" class="w-10 h-10 rounded-2xl bg-emeraldPop-500 text-white border-2 border-emeraldPop-700 font-display font-bold text-sm flex items-center justify-center">AR</div>
+          <div id="studentAvatar"
+            class="w-10 h-10 rounded-2xl bg-emeraldPop-500 text-white border-2 border-emeraldPop-700 font-display font-bold text-sm flex items-center justify-center">
+            AR</div>
           <div>
-            <div id="studentHeaderName" class="font-display font-bold text-sm sm:text-base text-ocean-900 leading-none">Siswa</div>
+            <div id="studentHeaderName" class="font-display font-bold text-sm sm:text-base text-ocean-900 leading-none">
+              Siswa</div>
             <div id="studentHeaderSub" class="text-xs font-bold text-ocean-500 mt-0.5">Kelas XI</div>
           </div>
         </div>
 
         <div class="flex items-center gap-2.5">
-          <div class="hidden sm:flex items-center gap-2.5 px-3.5 py-1.5 rounded-2xl bg-amberPop-50 border-2 border-amberPop-200">
+          <div
+            class="hidden sm:flex items-center gap-2.5 px-3.5 py-1.5 rounded-2xl bg-amberPop-50 border-2 border-amberPop-200">
             <span class="font-display text-xs font-bold text-amberPop-700" id="studentXpText">100 XP</span>
             <div class="w-24 h-2.5 rounded-full bg-white border border-amberPop-200 overflow-hidden">
-              <div id="studentProgressBar" class="h-full bg-emeraldPop-500 rounded-full transition-all duration-500" style="width:14%"></div>
+              <div id="studentProgressBar" class="h-full bg-emeraldPop-500 rounded-full transition-all duration-500"
+                style="width:14%"></div>
             </div>
             <span id="studentPctText" class="font-display text-[11px] font-bold text-emeraldPop-700">14%</span>
           </div>
 
-          <button onclick="openBadgeModal()" class="btn-3d btn-white px-3.5 py-1.5 text-xs inline-flex items-center gap-1.5">
+          <button onclick="openBadgeModal()"
+            class="btn-3d btn-white px-3.5 py-1.5 text-xs inline-flex items-center gap-1.5">
             <span>Lencana</span>
-            <span id="studentBadgePill" class="px-2 py-0.5 rounded-lg bg-amberPop-500 text-white text-[11px] font-bold">0/7</span>
+            <span id="studentBadgePill"
+              class="px-2 py-0.5 rounded-lg bg-amberPop-500 text-white text-[11px] font-bold">0/7</span>
           </button>
 
           <button onclick="logoutUser()" class="btn-3d btn-white px-3.5 py-1.5 text-xs">Keluar</button>
@@ -592,7 +826,8 @@
 
       <!-- 7-Step Interactive Stepper -->
       <div class="border-t-2 border-canvas-border bg-white/90">
-        <div id="questStepperBar" class="max-w-6xl mx-auto px-4 sm:px-6 py-2 flex items-center gap-1.5 overflow-x-auto"></div>
+        <div id="questStepperBar" class="max-w-6xl mx-auto px-4 sm:px-6 py-2 flex items-center gap-1.5 overflow-x-auto">
+        </div>
       </div>
     </header>
 
@@ -608,13 +843,16 @@
     <aside class="lg:w-72 shrink-0 bg-white border-b-2 lg:border-b-0 lg:border-r-2 border-canvas-border flex flex-col">
       <div class="p-5 border-b-2 border-canvas-border flex items-center justify-between gap-2">
         <div class="flex items-center gap-2.5">
-          <div class="w-10 h-10 rounded-2xl bg-emeraldPop-500 text-white border-2 border-emeraldPop-700 flex items-center justify-center" data-compass-logo></div>
+          <div
+            class="w-10 h-10 rounded-2xl bg-emeraldPop-500 text-white border-2 border-emeraldPop-700 flex items-center justify-center"
+            data-compass-logo></div>
           <div>
             <div class="font-display font-bold text-base text-ocean-900 leading-none">ArahMasaDepanku</div>
             <div class="text-[11px] font-bold text-emeraldPop-600 mt-0.5">Portal Guru BK</div>
           </div>
         </div>
-        <button onclick="document.getElementById('bkNav').classList.toggle('hidden')" class="lg:hidden btn-3d btn-white px-3 py-1.5 text-xs">Menu</button>
+        <button onclick="document.getElementById('bkNav').classList.toggle('hidden')"
+          class="lg:hidden btn-3d btn-white px-3 py-1.5 text-xs">Menu</button>
       </div>
 
       <div class="px-5 py-3.5 bg-emeraldPop-50 border-b-2 border-canvas-border">
@@ -623,14 +861,25 @@
       </div>
 
       <nav id="bkNav" class="hidden lg:flex flex-col p-3.5 gap-2 flex-1">
-        <button onclick="switchBkTab('ringkasan')" data-bk-tab="ringkasan" class="bk-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">1. Ringkasan</button>
-        <button onclick="switchBkTab('siswa')" data-bk-tab="siswa" class="bk-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">2. Data Siswa</button>
-        <button onclick="switchBkTab('hasil')" data-bk-tab="hasil" class="bk-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">3. Hasil Eksplorasi &amp; Angket</button>
-        <button onclick="switchBkTab('materi')" data-bk-tab="materi" class="bk-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">4. Kelola Materi &amp; Video</button>
-        <button onclick="switchBkTab('statistik')" data-bk-tab="statistik" class="bk-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">5. Statistik Angket</button>
+        <button onclick="switchBkTab('ringkasan')" data-bk-tab="ringkasan"
+          class="bk-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">1.
+          Ringkasan</button>
+        <button onclick="switchBkTab('siswa')" data-bk-tab="siswa"
+          class="bk-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">2.
+          Data Siswa</button>
+        <button onclick="switchBkTab('hasil')" data-bk-tab="hasil"
+          class="bk-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">3.
+          Hasil Eksplorasi &amp; Angket</button>
+        <button onclick="switchBkTab('materi')" data-bk-tab="materi"
+          class="bk-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">4.
+          Kelola Materi &amp; Video</button>
+        <button onclick="switchBkTab('statistik')" data-bk-tab="statistik"
+          class="bk-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">5.
+          Statistik Angket</button>
 
         <div class="mt-auto pt-6 space-y-2.5">
-          <div class="db-status-badge px-3 py-2 rounded-xl bg-emeraldPop-50 border-2 border-canvas-border text-[11px] font-bold text-ocean-500 flex items-center gap-2">
+          <div
+            class="db-status-badge px-3 py-2 rounded-xl bg-emeraldPop-50 border-2 border-canvas-border text-[11px] font-bold text-ocean-500 flex items-center gap-2">
             <span class="w-2 h-2 rounded-full bg-amberPop-500"></span>
             <span>Mode Lokal</span>
           </div>
@@ -651,24 +900,38 @@
     <aside class="lg:w-72 shrink-0 bg-white border-b-2 lg:border-b-0 lg:border-r-2 border-canvas-border flex flex-col">
       <div class="p-5 border-b-2 border-canvas-border flex items-center justify-between gap-2">
         <div class="flex items-center gap-2.5">
-          <div class="w-10 h-10 rounded-2xl bg-ocean-900 text-white border-2 border-ocean-700 flex items-center justify-center" data-compass-logo></div>
+          <div
+            class="w-10 h-10 rounded-2xl bg-ocean-900 text-white border-2 border-ocean-700 flex items-center justify-center"
+            data-compass-logo></div>
           <div>
             <div class="font-display font-bold text-base text-ocean-900 leading-none">ArahMasaDepanku</div>
             <div class="text-[11px] font-bold text-amberPop-700 mt-0.5">Dashboard Admin</div>
           </div>
         </div>
-        <button onclick="document.getElementById('adminNav').classList.toggle('hidden')" class="lg:hidden btn-3d btn-white px-3 py-1.5 text-xs">Menu</button>
+        <button onclick="document.getElementById('adminNav').classList.toggle('hidden')"
+          class="lg:hidden btn-3d btn-white px-3 py-1.5 text-xs">Menu</button>
       </div>
 
       <nav id="adminNav" class="hidden lg:flex flex-col p-3.5 gap-2 flex-1">
-        <button onclick="switchAdminTab('ringkasan')" data-adm-tab="ringkasan" class="adm-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">1. Ringkasan &amp; Log Sistem</button>
-        <button onclick="switchAdminTab('sekolah')" data-adm-tab="sekolah" class="adm-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">2. Data Sekolah</button>
-        <button onclick="switchAdminTab('guru')" data-adm-tab="guru" class="adm-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">3. Akun Guru BK</button>
-        <button onclick="switchAdminTab('kuesioner')" data-adm-tab="kuesioner" class="adm-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">4. Kelola Pertanyaan Kuesioner</button>
-        <button onclick="switchAdminTab('pengaturan')" data-adm-tab="pengaturan" class="adm-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">5. Pengaturan Akun</button>
+        <button onclick="switchAdminTab('ringkasan')" data-adm-tab="ringkasan"
+          class="adm-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">1.
+          Ringkasan &amp; Log Sistem</button>
+        <button onclick="switchAdminTab('sekolah')" data-adm-tab="sekolah"
+          class="adm-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">2.
+          Data Sekolah</button>
+        <button onclick="switchAdminTab('guru')" data-adm-tab="guru"
+          class="adm-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">3.
+          Akun Guru BK</button>
+        <button onclick="switchAdminTab('kuesioner')" data-adm-tab="kuesioner"
+          class="adm-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">4.
+          Kelola Pertanyaan Kuesioner</button>
+        <button onclick="switchAdminTab('pengaturan')" data-adm-tab="pengaturan"
+          class="adm-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer">5.
+          Pengaturan Akun</button>
 
         <div class="mt-auto pt-6 space-y-2.5">
-          <div class="db-status-badge px-3 py-2 rounded-xl bg-emeraldPop-50 border-2 border-canvas-border text-[11px] font-bold text-ocean-500 flex items-center gap-2">
+          <div
+            class="db-status-badge px-3 py-2 rounded-xl bg-emeraldPop-50 border-2 border-canvas-border text-[11px] font-bold text-ocean-500 flex items-center gap-2">
             <span class="w-2 h-2 rounded-full bg-amberPop-500"></span>
             <span>Mode Lokal</span>
           </div>
@@ -685,41 +948,59 @@
   <!-- =========================================================================
        MODAL LOGIN 3 PERAN (KEAMANAN KETAT — TANPA BOCORAN KREDENSIAL)
        ========================================================================= -->
-  <div id="authModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-ocean-900/55 backdrop-blur-xs">
+  <div id="authModal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-ocean-900/55 backdrop-blur-xs">
     <div class="tactile-card w-full max-w-md p-6 sm:p-7 relative max-h-[92vh] overflow-y-auto fade-slide-up">
-      <button onclick="closeAuthModal()" class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-emeraldPop-50 hover:bg-emeraldPop-100 flex items-center justify-center text-ocean-700 cursor-pointer" aria-label="Tutup">
-        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      <button onclick="closeAuthModal()"
+        class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-emeraldPop-50 hover:bg-emeraldPop-100 flex items-center justify-center text-ocean-700 cursor-pointer"
+        aria-label="Tutup">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
       </button>
 
       <div class="mb-5 pr-8">
-        <span class="inline-block px-3 py-0.5 rounded-full bg-emeraldPop-50 border-2 border-emeraldPop-200 text-emeraldPop-700 font-display text-[11px] font-semibold">Portal Akses</span>
+        <span
+          class="inline-block px-3 py-0.5 rounded-full bg-emeraldPop-50 border-2 border-emeraldPop-200 text-emeraldPop-700 font-display text-[11px] font-semibold">Portal
+          Akses</span>
         <h2 class="font-display text-2xl font-bold text-ocean-900 mt-1">Masuk ArahMasaDepanku</h2>
         <p class="text-xs font-semibold text-ocean-500 mt-0.5">Pilih peran pengguna untuk melanjutkan.</p>
       </div>
 
       <div class="grid grid-cols-3 gap-1.5 p-1.5 rounded-2xl bg-emeraldPop-50 border-2 border-canvas-border mb-5">
-        <button type="button" id="authTabSiswa" onclick="switchAuthRole('siswa')" class="py-2 rounded-xl font-display text-xs font-bold transition cursor-pointer">Siswa</button>
-        <button type="button" id="authTabBk" onclick="switchAuthRole('gurubk')" class="py-2 rounded-xl font-display text-xs font-bold transition cursor-pointer">Guru BK</button>
-        <button type="button" id="authTabAdmin" onclick="switchAuthRole('admin')" class="py-2 rounded-xl font-display text-xs font-bold transition cursor-pointer">Admin</button>
+        <button type="button" id="authTabSiswa" onclick="switchAuthRole('siswa')"
+          class="py-2 rounded-xl font-display text-xs font-bold transition cursor-pointer">Siswa</button>
+        <button type="button" id="authTabBk" onclick="switchAuthRole('gurubk')"
+          class="py-2 rounded-xl font-display text-xs font-bold transition cursor-pointer">Guru BK</button>
+        <button type="button" id="authTabAdmin" onclick="switchAuthRole('admin')"
+          class="py-2 rounded-xl font-display text-xs font-bold transition cursor-pointer">Admin</button>
       </div>
 
       <!-- PANEL SISWA -->
       <div id="authPanelSiswa" class="space-y-4">
         <div class="grid grid-cols-2 gap-1.5 p-1 rounded-xl bg-emeraldPop-50 border-2 border-canvas-border">
-          <button type="button" id="subTabLogin" onclick="switchSiswaSub('login')" class="py-1.5 rounded-lg font-display text-xs font-bold transition bg-white text-ocean-900 shadow-xs cursor-pointer">Masuk</button>
-          <button type="button" id="subTabReg" onclick="switchSiswaSub('register')" class="py-1.5 rounded-lg font-display text-xs font-bold transition text-ocean-500 cursor-pointer">Daftar Mandiri</button>
+          <button type="button" id="subTabLogin" onclick="switchSiswaSub('login')"
+            class="py-1.5 rounded-lg font-display text-xs font-bold transition bg-white text-ocean-900 shadow-xs cursor-pointer">Masuk</button>
+          <button type="button" id="subTabReg" onclick="switchSiswaSub('register')"
+            class="py-1.5 rounded-lg font-display text-xs font-bold transition text-ocean-500 cursor-pointer">Daftar
+            Mandiri</button>
         </div>
 
         <form id="siswaLoginForm" onsubmit="handleStudentLogin(event)" class="space-y-3.5" autocomplete="off">
           <div>
             <label for="stLoginNis" class="block text-xs font-bold text-ocean-900 mb-1">NIS / Username</label>
-            <input id="stLoginNis" type="text" required autocomplete="off" placeholder="Masukkan NIS atau username" class="w-full px-3.5 py-2.5 text-sm tactile-input" />
+            <input id="stLoginNis" type="text" required autocomplete="off" placeholder="Masukkan NIS atau username"
+              class="w-full px-3.5 py-2.5 text-sm tactile-input" />
           </div>
           <div>
             <label for="stLoginPass" class="block text-xs font-bold text-ocean-900 mb-1">Kata Sandi</label>
             <div class="relative">
-              <input id="stLoginPass" type="password" required autocomplete="new-password" placeholder="Masukkan kata sandi" class="w-full px-3.5 py-2.5 pr-10 text-sm tactile-input" />
-              <button type="button" onclick="toggleEye('stLoginPass', this)" class="absolute right-3 top-1/2 -translate-y-1/2 text-ocean-500 hover:text-emeraldPop-600 cursor-pointer" aria-label="Lihat kata sandi"></button>
+              <input id="stLoginPass" type="password" required autocomplete="new-password"
+                placeholder="Masukkan kata sandi" class="w-full px-3.5 py-2.5 pr-10 text-sm tactile-input" />
+              <button type="button" onclick="toggleEye('stLoginPass', this)"
+                class="absolute right-3 top-1/2 -translate-y-1/2 text-ocean-500 hover:text-emeraldPop-600 cursor-pointer"
+                aria-label="Lihat kata sandi"></button>
             </div>
           </div>
           <p id="stLoginErr" class="hidden text-xs font-bold text-[#EF4444]"></p>
@@ -727,13 +1008,15 @@
         </form>
 
         <form id="siswaRegForm" onsubmit="handleStudentRegister(event)" class="hidden space-y-3" autocomplete="off">
-          <div class="rounded-xl bg-emeraldPop-50 border-2 border-emeraldPop-200 p-3 text-[11px] font-bold text-emeraldPop-700 leading-relaxed">
+          <div
+            class="rounded-xl bg-emeraldPop-50 border-2 border-emeraldPop-200 p-3 text-[11px] font-bold text-emeraldPop-700 leading-relaxed">
             Privasi terjaga (UU PDP): kamu dapat menggunakan inisial atau nama panggilan.
           </div>
           <div class="grid grid-cols-2 gap-2.5">
             <div>
               <label for="stRegNis" class="block text-xs font-bold text-ocean-900 mb-1">NIS / Username</label>
-              <input id="stRegNis" type="text" required autocomplete="off" placeholder="NIS atau username" class="w-full px-3 py-2 text-sm tactile-input" />
+              <input id="stRegNis" type="text" required autocomplete="off" placeholder="NIS atau username"
+                class="w-full px-3 py-2 text-sm tactile-input" />
             </div>
             <div>
               <label for="stRegKelas" class="block text-xs font-bold text-ocean-900 mb-1">Kelas</label>
@@ -746,7 +1029,8 @@
           </div>
           <div>
             <label for="stRegName" class="block text-xs font-bold text-ocean-900 mb-1">Nama / Inisial</label>
-            <input id="stRegName" type="text" required autocomplete="off" placeholder="Nama atau inisial" class="w-full px-3 py-2 text-sm tactile-input" />
+            <input id="stRegName" type="text" required autocomplete="off" placeholder="Nama atau inisial"
+              class="w-full px-3 py-2 text-sm tactile-input" />
           </div>
           <div>
             <label for="stRegSchool" class="block text-xs font-bold text-ocean-900 mb-1">Asal Sekolah</label>
@@ -755,8 +1039,11 @@
           <div>
             <label for="stRegPass" class="block text-xs font-bold text-ocean-900 mb-1">Buat Kata Sandi</label>
             <div class="relative">
-              <input id="stRegPass" type="password" minlength="4" required autocomplete="new-password" placeholder="Minimal 4 karakter" class="w-full px-3 py-2 pr-10 text-sm tactile-input" />
-              <button type="button" onclick="toggleEye('stRegPass', this)" class="absolute right-3 top-1/2 -translate-y-1/2 text-ocean-500 hover:text-emeraldPop-600 cursor-pointer" aria-label="Lihat kata sandi"></button>
+              <input id="stRegPass" type="password" minlength="4" required autocomplete="new-password"
+                placeholder="Minimal 4 karakter" class="w-full px-3 py-2 pr-10 text-sm tactile-input" />
+              <button type="button" onclick="toggleEye('stRegPass', this)"
+                class="absolute right-3 top-1/2 -translate-y-1/2 text-ocean-500 hover:text-emeraldPop-600 cursor-pointer"
+                aria-label="Lihat kata sandi"></button>
             </div>
           </div>
           <p id="stRegErr" class="hidden text-xs font-bold text-[#EF4444]"></p>
@@ -768,13 +1055,17 @@
       <form id="authPanelBk" onsubmit="handleBkLogin(event)" class="hidden space-y-3.5" autocomplete="off">
         <div>
           <label for="bkLoginUser" class="block text-xs font-bold text-ocean-900 mb-1">Username</label>
-          <input id="bkLoginUser" type="text" required autocomplete="off" placeholder="Masukkan username" class="w-full px-3.5 py-2.5 text-sm tactile-input" />
+          <input id="bkLoginUser" type="text" required autocomplete="off" placeholder="Masukkan username"
+            class="w-full px-3.5 py-2.5 text-sm tactile-input" />
         </div>
         <div>
           <label for="bkLoginPass" class="block text-xs font-bold text-ocean-900 mb-1">Kata Sandi</label>
           <div class="relative">
-            <input id="bkLoginPass" type="password" required autocomplete="new-password" placeholder="Masukkan kata sandi" class="w-full px-3.5 py-2.5 pr-10 text-sm tactile-input" />
-            <button type="button" onclick="toggleEye('bkLoginPass', this)" class="absolute right-3 top-1/2 -translate-y-1/2 text-ocean-500 hover:text-emeraldPop-600 cursor-pointer" aria-label="Lihat kata sandi"></button>
+            <input id="bkLoginPass" type="password" required autocomplete="new-password"
+              placeholder="Masukkan kata sandi" class="w-full px-3.5 py-2.5 pr-10 text-sm tactile-input" />
+            <button type="button" onclick="toggleEye('bkLoginPass', this)"
+              class="absolute right-3 top-1/2 -translate-y-1/2 text-ocean-500 hover:text-emeraldPop-600 cursor-pointer"
+              aria-label="Lihat kata sandi"></button>
           </div>
         </div>
         <p id="bkLoginErr" class="hidden text-xs font-bold text-[#EF4444]"></p>
@@ -785,13 +1076,17 @@
       <form id="authPanelAdmin" onsubmit="handleAdminLogin(event)" class="hidden space-y-3.5" autocomplete="off">
         <div>
           <label for="admLoginUser" class="block text-xs font-bold text-ocean-900 mb-1">Username</label>
-          <input id="admLoginUser" type="text" required autocomplete="off" placeholder="Masukkan username" class="w-full px-3.5 py-2.5 text-sm tactile-input" />
+          <input id="admLoginUser" type="text" required autocomplete="off" placeholder="Masukkan username"
+            class="w-full px-3.5 py-2.5 text-sm tactile-input" />
         </div>
         <div>
           <label for="admLoginPass" class="block text-xs font-bold text-ocean-900 mb-1">Kata Sandi</label>
           <div class="relative">
-            <input id="admLoginPass" type="password" required autocomplete="new-password" placeholder="Masukkan kata sandi" class="w-full px-3.5 py-2.5 pr-10 text-sm tactile-input" />
-            <button type="button" onclick="toggleEye('admLoginPass', this)" class="absolute right-3 top-1/2 -translate-y-1/2 text-ocean-500 hover:text-emeraldPop-600 cursor-pointer" aria-label="Lihat kata sandi"></button>
+            <input id="admLoginPass" type="password" required autocomplete="new-password"
+              placeholder="Masukkan kata sandi" class="w-full px-3.5 py-2.5 pr-10 text-sm tactile-input" />
+            <button type="button" onclick="toggleEye('admLoginPass', this)"
+              class="absolute right-3 top-1/2 -translate-y-1/2 text-ocean-500 hover:text-emeraldPop-600 cursor-pointer"
+              aria-label="Lihat kata sandi"></button>
           </div>
         </div>
         <p id="admLoginErr" class="hidden text-xs font-bold text-[#EF4444]"></p>
@@ -801,16 +1096,23 @@
   </div>
 
   <!-- GENERIC MODAL & CONFIRM MODAL -->
-  <div id="genericModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-ocean-900/55 backdrop-blur-xs">
+  <div id="genericModal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-ocean-900/55 backdrop-blur-xs">
     <div class="tactile-card w-full max-w-2xl p-6 relative max-h-[90vh] overflow-y-auto fade-slide-up">
-      <button onclick="closeGenericModal()" class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-emeraldPop-50 hover:bg-emeraldPop-100 flex items-center justify-center text-ocean-700 cursor-pointer" aria-label="Tutup">
-        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      <button onclick="closeGenericModal()"
+        class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-emeraldPop-50 hover:bg-emeraldPop-100 flex items-center justify-center text-ocean-700 cursor-pointer"
+        aria-label="Tutup">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
       </button>
       <div id="genericModalBody"></div>
     </div>
   </div>
 
-  <div id="confirmModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-ocean-900/55 backdrop-blur-xs">
+  <div id="confirmModal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-ocean-900/55 backdrop-blur-xs">
     <div class="tactile-card w-full max-w-sm p-6 space-y-4 fade-slide-up">
       <h3 id="confirmTitle" class="font-display text-lg font-bold text-ocean-900">Konfirmasi</h3>
       <p id="confirmMsg" class="text-sm font-semibold text-ocean-500 leading-relaxed"></p>
@@ -851,7 +1153,7 @@
       </svg>
     `;
     const EYE_OPEN_SVG = `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>`;
-    const EYE_OFF_SVG  = `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/><line x1="1" y1="1" x2="23" y2="23"/></svg>`;
+    const EYE_OFF_SVG = `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/><line x1="1" y1="1" x2="23" y2="23"/></svg>`;
 
     // Maskot NAVI — Karakter Kompas Ramah dengan Topi Penjelajah & Jarum Amber yang Berputar
     function getNaviSvg(needleDeg = 0, blink = false) {
@@ -877,11 +1179,11 @@
 
           <!-- Mata Ekspresif -->
           ${blink
-            ? `<path d="M44 68 Q49 64 54 68" stroke="#0F2A3D" stroke-width="3" stroke-linecap="round" fill="none"/>
+          ? `<path d="M44 68 Q49 64 54 68" stroke="#0F2A3D" stroke-width="3" stroke-linecap="round" fill="none"/>
                <path d="M66 68 Q71 64 76 68" stroke="#0F2A3D" stroke-width="3" stroke-linecap="round" fill="none"/>`
-            : `<circle cx="49" cy="68" r="4.2" fill="#0F2A3D"/><circle cx="47.5" cy="66.5" r="1.5" fill="#FFFFFF"/>
+          : `<circle cx="49" cy="68" r="4.2" fill="#0F2A3D"/><circle cx="47.5" cy="66.5" r="1.5" fill="#FFFFFF"/>
                <circle cx="71" cy="68" r="4.2" fill="#0F2A3D"/><circle cx="69.5" cy="66.5" r="1.5" fill="#FFFFFF"/>`
-          }
+        }
 
           <!-- Senyum Hangat -->
           <path d="M51 79 Q60 88 69 79" stroke="#0F2A3D" stroke-width="3.2" stroke-linecap="round" fill="none"/>
@@ -899,56 +1201,56 @@
 
     // 6 Dimensi RIASEC — STRICT 2 POP COLORS + DEEP NAVY (TANPA PELANGI)
     const RIASEC_META = {
-      R: { code:'R', name:'Realistic', deg:0, color:'#0EA57A', tint:'#E6F9F2', desc:'Menyukai aktivitas praktis, teknis, menggunakan alat, atau kegiatan lapangan.', fields:'Teknik, keterampilan vokasi, kegiatan lapangan.' },
-      I: { code:'I', name:'Investigative', deg:60, color:'#0F2A3D', tint:'#F6FBF9', desc:'Menyukai analisis, penelitian, logika, dan pemecahan masalah.', fields:'Sains, informatika, penelitian, analisis data.' },
-      A: { code:'A', name:'Artistic', deg:120, color:'#F59E0B', tint:'#FFF7E0', desc:'Menyukai kreativitas, desain visual, penulisan, dan ekspresi gagasan.', fields:'Seni, desain, penulisan kreatif, produksi konten.' },
-      S: { code:'S', name:'Social', deg:180, color:'#059669', tint:'#E6F9F2', desc:'Menyukai kegiatan membantu, mengajar, mendengarkan, dan mendukung orang lain.', fields:'Pendidikan, Bimbingan & Konseling, layanan sosial.' },
-      E: { code:'E', name:'Enterprising', deg:240, color:'#E68A00', tint:'#FFF7E0', desc:'Menyukai inisiatif, kepemimpinan, persuasi, dan kegiatan usaha.', fields:'Bisnis, pemasaran, kewirausahaan, manajemen.' },
-      C: { code:'C', name:'Conventional', deg:300, color:'#047857', tint:'#F6FBF9', desc:'Menyukai keteraturan, pengelolaan informasi, dan pekerjaan terstruktur.', fields:'Administrasi, akuntansi, pengelolaan data.' }
+      R: { code: 'R', name: 'Realistic', deg: 0, color: '#0EA57A', tint: '#E6F9F2', desc: 'Menyukai aktivitas praktis, teknis, menggunakan alat, atau kegiatan lapangan.', fields: 'Teknik, keterampilan vokasi, kegiatan lapangan.' },
+      I: { code: 'I', name: 'Investigative', deg: 60, color: '#0F2A3D', tint: '#F6FBF9', desc: 'Menyukai analisis, penelitian, logika, dan pemecahan masalah.', fields: 'Sains, informatika, penelitian, analisis data.' },
+      A: { code: 'A', name: 'Artistic', deg: 120, color: '#F59E0B', tint: '#FFF7E0', desc: 'Menyukai kreativitas, desain visual, penulisan, dan ekspresi gagasan.', fields: 'Seni, desain, penulisan kreatif, produksi konten.' },
+      S: { code: 'S', name: 'Social', deg: 180, color: '#059669', tint: '#E6F9F2', desc: 'Menyukai kegiatan membantu, mengajar, mendengarkan, dan mendukung orang lain.', fields: 'Pendidikan, Bimbingan & Konseling, layanan sosial.' },
+      E: { code: 'E', name: 'Enterprising', deg: 240, color: '#E68A00', tint: '#FFF7E0', desc: 'Menyukai inisiatif, kepemimpinan, persuasi, dan kegiatan usaha.', fields: 'Bisnis, pemasaran, kewirausahaan, manajemen.' },
+      C: { code: 'C', name: 'Conventional', deg: 300, color: '#047857', tint: '#F6FBF9', desc: 'Menyukai keteraturan, pengelolaan informasi, dan pekerjaan terstruktur.', fields: 'Administrasi, akuntansi, pengelolaan data.' }
     };
 
     const RIASEC_ITEMS = [
-      { id:'r1', dim:'R', text:'Saya senang merakit, memperbaiki peralatan, atau mempraktikkan keterampilan teknis.' },
-      { id:'r2', dim:'R', text:'Saya menikmati kegiatan praktik di laboratorium, bengkel kerja, atau lapangan.' },
-      { id:'i1', dim:'I', text:'Saya tertarik menganalisis data, meneliti penyebab masalah, atau soal logika.' },
-      { id:'i2', dim:'I', text:'Saya senang mempelajari cara kerja sains dan teknologi secara mendalam.' },
-      { id:'a1', dim:'A', text:'Saya senang membuat desain visual, menggambar, menulis, atau menyusun konten.' },
-      { id:'a2', dim:'A', text:'Saya menikmati ruang untuk mengekspresikan ide kreatif secara bebas.' },
-      { id:'s1', dim:'S', text:'Saya senang membantu teman memahami materi atau mendengarkan cerita orang lain.' },
-      { id:'s2', dim:'S', text:'Saya tertarik pada kegiatan mengajar, pendampingan, atau kerja sosial.' },
-      { id:'e1', dim:'E', text:'Saya percaya diri memimpin diskusi, mengorganisir acara, atau mempresentasikan ide.' },
-      { id:'e2', dim:'E', text:'Saya tertarik merancang proyek usaha, pemasaran, atau mengambil inisiatif tim.' },
-      { id:'c1', dim:'C', text:'Saya senang menyusun jadwal, merapikan dokumen, atau mengelola catatan dengan teliti.' },
-      { id:'c2', dim:'C', text:'Saya nyaman bekerja dengan aturan jelas, data terstruktur, dan pemeriksaan detail.' }
+      { id: 'r1', dim: 'R', text: 'Saya senang merakit, memperbaiki peralatan, atau mempraktikkan keterampilan teknis.' },
+      { id: 'r2', dim: 'R', text: 'Saya menikmati kegiatan praktik di laboratorium, bengkel kerja, atau lapangan.' },
+      { id: 'i1', dim: 'I', text: 'Saya tertarik menganalisis data, meneliti penyebab masalah, atau soal logika.' },
+      { id: 'i2', dim: 'I', text: 'Saya senang mempelajari cara kerja sains dan teknologi secara mendalam.' },
+      { id: 'a1', dim: 'A', text: 'Saya senang membuat desain visual, menggambar, menulis, atau menyusun konten.' },
+      { id: 'a2', dim: 'A', text: 'Saya menikmati ruang untuk mengekspresikan ide kreatif secara bebas.' },
+      { id: 's1', dim: 'S', text: 'Saya senang membantu teman memahami materi atau mendengarkan cerita orang lain.' },
+      { id: 's2', dim: 'S', text: 'Saya tertarik pada kegiatan mengajar, pendampingan, atau kerja sosial.' },
+      { id: 'e1', dim: 'E', text: 'Saya percaya diri memimpin diskusi, mengorganisir acara, atau mempresentasikan ide.' },
+      { id: 'e2', dim: 'E', text: 'Saya tertarik merancang proyek usaha, pemasaran, atau mengambil inisiatif tim.' },
+      { id: 'c1', dim: 'C', text: 'Saya senang menyusun jadwal, merapikan dokumen, atau mengelola catatan dengan teliti.' },
+      { id: 'c2', dim: 'C', text: 'Saya nyaman bekerja dengan aturan jelas, data terstruktur, dan pemeriksaan detail.' }
     ];
 
     const STRENGTH_CHIPS = ['Komunikasi', 'Desain / Menggambar', 'Logika & Komputer', 'Menulis', 'Kerja Tim', 'Menjelaskan Materi', 'Kepemimpinan', 'Analisis', 'Ketelitian / Administrasi', 'Keterampilan Teknis', 'Bahasa Asing', 'Manajemen Waktu'];
     const GROWTH_CHIPS = ['Public Speaking', 'Pemrograman / TI', 'Portofolio Desain', 'Bahasa Inggris', 'Pengelolaan Bisnis', 'Riset & Penulisan', 'Manajemen Waktu', 'Pengambilan Keputusan'];
     const CORE_VALUES = [
-      { id:'Kreativitas', desc:'Menghasilkan gagasan dan karya baru yang bermakna.' },
-      { id:'Membantu Sesama', desc:'Memberi kontribusi positif bagi orang lain.' },
-      { id:'Kemandirian', desc:'Mampu mengambil keputusan dan bekerja secara mandiri.' },
-      { id:'Stabilitas', desc:'Lingkungan kerja yang teratur, jelas, dan tenang.' },
-      { id:'Kepemimpinan', desc:'Menggerakkan dan menginspirasi orang lain.' },
-      { id:'Belajar Berkelanjutan', desc:'Terus bertumbuh dan mempelajari hal baru.' }
+      { id: 'Kreativitas', desc: 'Menghasilkan gagasan dan karya baru yang bermakna.' },
+      { id: 'Membantu Sesama', desc: 'Memberi kontribusi positif bagi orang lain.' },
+      { id: 'Kemandirian', desc: 'Mampu mengambil keputusan dan bekerja secara mandiri.' },
+      { id: 'Stabilitas', desc: 'Lingkungan kerja yang teratur, jelas, dan tenang.' },
+      { id: 'Kepemimpinan', desc: 'Menggerakkan dan menginspirasi orang lain.' },
+      { id: 'Belajar Berkelanjutan', desc: 'Terus bertumbuh dan mempelajari hal baru.' }
     ];
 
     const DEFAULT_CLUSTERS = [
-      { id:'seni', title:'Seni & Desain', riasec:['A'], tone:'amber', prodi:'Desain Komunikasi Visual, Desain Produk, Seni.', skills:'Kreativitas, komunikasi visual, penyusunan portofolio.', jobs:'Desainer, ilustrator, pekerja konten.' },
-      { id:'tekno', title:'Teknologi Digital', riasec:['I'], tone:'emerald', prodi:'Informatika, Sistem Informasi, bidang teknologi terkait.', skills:'Logika, pemecahan masalah, literasi digital.', jobs:'Pengembang perangkat lunak, analis sistem, dukungan TI.' },
-      { id:'didik', title:'Pendidikan & Konseling', riasec:['S'], tone:'emerald', prodi:'Pendidikan, Bimbingan dan Konseling, bidang terkait.', skills:'Komunikasi, empati, kemampuan belajar dan memfasilitasi.', jobs:'Guru atau tenaga terkait sesuai kualifikasi profesi.' },
-      { id:'bisnis', title:'Bisnis & Kewirausahaan', riasec:['E','C'], tone:'amber', prodi:'Manajemen, Akuntansi, Bisnis Digital.', skills:'Komunikasi, perencanaan, numerasi, pengelolaan usaha.', jobs:'Wirausaha, pemasaran, administrasi bisnis.' },
-      { id:'teknik', title:'Teknik & Keterampilan Praktis', riasec:['R'], tone:'navy', prodi:'Teknik Mesin, Elektro, dan program vokasi terkait.', skills:'Ketelitian, pemecahan masalah teknis, keselamatan kerja.', jobs:'Teknisi atau tenaga teknis sesuai kualifikasi.' }
+      { id: 'seni', title: 'Seni & Desain', riasec: ['A'], tone: 'amber', prodi: 'Desain Komunikasi Visual, Desain Produk, Seni.', skills: 'Kreativitas, komunikasi visual, penyusunan portofolio.', jobs: 'Desainer, ilustrator, pekerja konten.' },
+      { id: 'tekno', title: 'Teknologi Digital', riasec: ['I'], tone: 'emerald', prodi: 'Informatika, Sistem Informasi, bidang teknologi terkait.', skills: 'Logika, pemecahan masalah, literasi digital.', jobs: 'Pengembang perangkat lunak, analis sistem, dukungan TI.' },
+      { id: 'didik', title: 'Pendidikan & Konseling', riasec: ['S'], tone: 'emerald', prodi: 'Pendidikan, Bimbingan dan Konseling, bidang terkait.', skills: 'Komunikasi, empati, kemampuan belajar dan memfasilitasi.', jobs: 'Guru atau tenaga terkait sesuai kualifikasi profesi.' },
+      { id: 'bisnis', title: 'Bisnis & Kewirausahaan', riasec: ['E', 'C'], tone: 'amber', prodi: 'Manajemen, Akuntansi, Bisnis Digital.', skills: 'Komunikasi, perencanaan, numerasi, pengelolaan usaha.', jobs: 'Wirausaha, pemasaran, administrasi bisnis.' },
+      { id: 'teknik', title: 'Teknik & Keterampilan Praktis', riasec: ['R'], tone: 'navy', prodi: 'Teknik Mesin, Elektro, dan program vokasi terkait.', skills: 'Ketelitian, pemecahan masalah teknis, keselamatan kerja.', jobs: 'Teknisi atau tenaga teknis sesuai kualifikasi.' }
     ];
 
     const DEFAULT_READINESS = [
-      { id:'q1', text:'Saya memiliki gambaran mengenai bidang yang ingin saya eksplorasi.', options:['Ya','Sebagian','Belum'] },
-      { id:'q2', text:'Saya mengetahui kegiatan yang paling saya minati.', options:['Ya','Sebagian','Belum'] },
-      { id:'q3', text:'Saya mengetahui kemampuan yang telah saya miliki.', options:['Ya','Sebagian','Belum'] },
-      { id:'q4', text:'Saya mengetahui kemampuan yang ingin saya kembangkan.', options:['Ya','Sebagian','Belum'] },
-      { id:'q5', text:'Saya mudah menemukan informasi pendidikan dan pekerjaan yang tepercaya.', options:['Ya','Kadang-kadang','Belum'] },
-      { id:'q6', text:'Saya membutuhkan media yang membantu eksplorasi minat dan kemampuan.', options:['Sangat Membutuhkan','Membutuhkan','Tidak Terlalu Membutuhkan'] },
-      { id:'q7', text:'Informasi yang paling saya perlukan adalah tentang...', options:['Studi lanjutan','Pekerjaan','Keterampilan','Perencanaan karier','Lainnya'] }
+      { id: 'q1', text: 'Saya memiliki gambaran mengenai bidang yang ingin saya eksplorasi.', options: ['Ya', 'Sebagian', 'Belum'] },
+      { id: 'q2', text: 'Saya mengetahui kegiatan yang paling saya minati.', options: ['Ya', 'Sebagian', 'Belum'] },
+      { id: 'q3', text: 'Saya mengetahui kemampuan yang telah saya miliki.', options: ['Ya', 'Sebagian', 'Belum'] },
+      { id: 'q4', text: 'Saya mengetahui kemampuan yang ingin saya kembangkan.', options: ['Ya', 'Sebagian', 'Belum'] },
+      { id: 'q5', text: 'Saya mudah menemukan informasi pendidikan dan pekerjaan yang tepercaya.', options: ['Ya', 'Kadang-kadang', 'Belum'] },
+      { id: 'q6', text: 'Saya membutuhkan media yang membantu eksplorasi minat dan kemampuan.', options: ['Sangat Membutuhkan', 'Membutuhkan', 'Tidak Terlalu Membutuhkan'] },
+      { id: 'q7', text: 'Informasi yang paling saya perlukan adalah tentang...', options: ['Studi lanjutan', 'Pekerjaan', 'Keterampilan', 'Perencanaan karier', 'Lainnya'] }
     ];
 
     const DEFAULT_RESPONSE = [
@@ -966,23 +1268,23 @@
     const DEFAULT_OPEN_Q = 'Bagian mana yang paling membantu, dan apa yang perlu diperbaiki dari website ini?';
 
     const EXPLORER_BADGES = [
-      { id:'b1', name:'Orientasi Etis', desc:'Menyetujui komitmen privasi & menonton pengantar.' },
-      { id:'b2', name:'Penjelajah Minat', desc:'Menyelesaikan refleksi 6 dimensi RIASEC.' },
-      { id:'b3', name:'Peta Kemampuan', desc:'Memetakan kekuatan, skill target, & nilai pribadi.' },
-      { id:'b4', name:'Pencari Rumpun', desc:'Menandai rumpun favorit & mengisi refleksi.' },
-      { id:'b5', name:'Arsitek Masa Depan', desc:'Menyusun alternatif & checklist 1–3 bulan.' },
-      { id:'b6', name:'Suara Siswa', desc:'Menyelesaikan Kuesioner Kesiapan & Angket Respons.' },
-      { id:'b7', name:'Siap Konsultasi BK', desc:'Membuka Paspor Masa Depan & tindak lanjut BK.' }
+      { id: 'b1', name: 'Orientasi Etis', desc: 'Menyetujui komitmen privasi & menonton pengantar.' },
+      { id: 'b2', name: 'Penjelajah Minat', desc: 'Menyelesaikan refleksi 6 dimensi RIASEC.' },
+      { id: 'b3', name: 'Peta Kemampuan', desc: 'Memetakan kekuatan, skill target, & nilai pribadi.' },
+      { id: 'b4', name: 'Pencari Rumpun', desc: 'Menandai rumpun favorit & mengisi refleksi.' },
+      { id: 'b5', name: 'Arsitek Masa Depan', desc: 'Menyusun alternatif & checklist 1–3 bulan.' },
+      { id: 'b6', name: 'Suara Siswa', desc: 'Menyelesaikan Kuesioner Kesiapan & Angket Respons.' },
+      { id: 'b7', name: 'Siap Konsultasi BK', desc: 'Membuka Paspor Masa Depan & tindak lanjut BK.' }
     ];
 
     const STEP_ITEMS = [
-      { num:1, label:'Pengantar' },
-      { num:2, label:'Minat RIASEC' },
-      { num:3, label:'Kemampuan' },
-      { num:4, label:'5 Rumpun' },
-      { num:5, label:'Rencana' },
-      { num:6, label:'Kuesioner' },
-      { num:7, label:'Paspor & BK' }
+      { num: 1, label: 'Pengantar' },
+      { num: 2, label: 'Minat RIASEC' },
+      { num: 3, label: 'Kemampuan' },
+      { num: 4, label: '5 Rumpun' },
+      { num: 5, label: 'Rencana' },
+      { num: 6, label: 'Kuesioner' },
+      { num: 7, label: 'Paspor & BK' }
     ];
 
     /* =========================================================================
@@ -1001,48 +1303,48 @@
       heroRiasecCode: 'R',
 
       schools: [
-        { id:'sch-1', name:'SMA Mitra Bimbingan Karier', npsn:'10807001', city:'Bandar Lampung' },
-        { id:'sch-2', name:'SMA Negeri 1 Harapan', npsn:'10807002', city:'Bandar Lampung' }
+        { id: 'sch-1', name: 'SMA Mitra Bimbingan Karier', npsn: '10807001', city: 'Bandar Lampung' },
+        { id: 'sch-2', name: 'SMA Negeri 1 Harapan', npsn: '10807002', city: 'Bandar Lampung' }
       ],
       bkAccounts: [
-        { id:'bk-1', name:'Ani Wulandari', username:'gurubk', password:'bk2026', school:'SMA Mitra Bimbingan Karier', status:'Aktif' }
+        { id: 'bk-1', name: 'Ani Wulandari', username: 'gurubk', password: 'bk2026', school: 'SMA Mitra Bimbingan Karier', status: 'Aktif' }
       ],
       adminPassword: 'admin123',
       students: [
-        { nis:'202601', name:'AR (Aulia)', kelas:'XI', school:'SMA Mitra Bimbingan Karier', password:'siswa123', created_at:'2026-11-28T08:00:00Z' }
+        { nis: '202601', name: 'AR (Aulia)', kelas: 'XI', school: 'SMA Mitra Bimbingan Karier', password: 'siswa123', created_at: '2026-11-28T08:00:00Z' }
       ],
       submissions: [
         {
-          nis:'202601',
+          nis: '202601',
           consent: true,
           videoNote: 'Perencanaan masa depan dimulai dari mengenali diri sendiri dan menyusun langkah kecil yang realistis.',
-          riasecAnswers: { r1:2, r2:2, i1:4, i2:4, a1:3, a2:3, s1:4, s2:4, e1:3, e2:2, c1:3, c2:2 },
-          riasecScores: { R:4, I:8, A:6, S:8, E:5, C:5 },
-          topRiasec: ['I','S','A'],
+          riasecAnswers: { r1: 2, r2: 2, i1: 4, i2: 4, a1: 3, a2: 3, s1: 4, s2: 4, e1: 3, e2: 2, c1: 3, c2: 2 },
+          riasecScores: { R: 4, I: 8, A: 6, S: 8, E: 5, C: 5 },
+          topRiasec: ['I', 'S', 'A'],
           strengths: ['Logika & Komputer', 'Komunikasi', 'Kerja Tim'],
           growthTargets: ['Public Speaking', 'Riset & Penulisan'],
           coreValues: ['Membantu Sesama', 'Belajar Berkelanjutan'],
           proudStory: 'Membantu teman belajar persiapan ujian dan mengelola kegiatan literasi sekolah.',
           favoriteClusters: ['tekno', 'didik'],
           clusterReflections: {
-            tekno: { q1:'Sangat menarik karena relevan dengan perkembangan zaman.', q2:'Pemrograman dasar & logika.', q3:'Syarat masuk prodi Informatika di SNPMB.', q4:'Ibu Ani Wulandari dan guru TIK.' }
+            tekno: { q1: 'Sangat menarik karena relevan dengan perkembangan zaman.', q2: 'Pemrograman dasar & logika.', q3: 'Syarat masuk prodi Informatika di SNPMB.', q4: 'Ibu Ani Wulandari dan guru TIK.' }
           },
           alternatives: [
-            { field:'Teknologi Digital (Informatika)', reason:'Suka analisis dan pemecahan masalah.' },
-            { field:'Pendidikan & Konseling (BK)', reason:'Suka mendengarkan dan membantu teman.' },
-            { field:'', reason:'' }
+            { field: 'Teknologi Digital (Informatika)', reason: 'Suka analisis dan pemecahan masalah.' },
+            { field: 'Pendidikan & Konseling (BK)', reason: 'Suka mendengarkan dan membantu teman.' },
+            { field: '', reason: '' }
           ],
           careerGoal: 'Memahami syarat masuk 2 program studi pilihan dan mulai melatih keterampilan dasar semester ini.',
           actionChecklist: [
-            { text:'Mengecek informasi program studi resmi di SNPMB & PDDikti', done:true },
-            { text:'Mengikuti 1 kegiatan pengembangan skill dasar sesuai minat', done:false },
-            { text:'Berdiskusi dengan Ibu Ani Wulandari terkait 2 alternatif pilihan', done:false }
+            { text: 'Mengecek informasi program studi resmi di SNPMB & PDDikti', done: true },
+            { text: 'Mengikuti 1 kegiatan pengembangan skill dasar sesuai minat', done: false },
+            { text: 'Berdiskusi dengan Ibu Ani Wulandari terkait 2 alternatif pilihan', done: false }
           ],
           reviewDate: '2027-02-28',
-          readinessAnswers: { q1:'Sebagian', q2:'Ya', q3:'Ya', q4:'Ya', q5:'Kadang-kadang', q6:'Sangat Membutuhkan', q7:'Studi lanjutan' },
-          responseAnswers: [4,4,4,4,4,4,4,4,4,4],
+          readinessAnswers: { q1: 'Sebagian', q2: 'Ya', q3: 'Ya', q4: 'Ya', q5: 'Kadang-kadang', q6: 'Sangat Membutuhkan', q7: 'Studi lanjutan' },
+          responseAnswers: [4, 4, 4, 4, 4, 4, 4, 4, 4, 4],
           openFeedback: 'Tampilannya cerah, segar, dan sangat mudah dipahami.',
-          badges: ['b1','b2','b3','b4','b5','b6','b7'],
+          badges: ['b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7'],
           updated_at: '2026-11-30T09:15:00Z'
         }
       ],
@@ -1053,9 +1355,9 @@
         bkName: 'Ani Wulandari',
         bkWa: '+62 819-9302-2316',
         officialLinks: [
-          { label:'SNPMB Kemdikbud', url:'https://snpmb.bppp.kemdikbud.go.id/' },
-          { label:'PDDikti Kemdikbud', url:'https://pddikti.kemdikbud.go.id/' },
-          { label:'SIAPkerja Kemnaker', url:'https://siapkerja.kemnaker.go.id/' }
+          { label: 'SNPMB Kemdikbud', url: 'https://snpmb.bppp.kemdikbud.go.id/' },
+          { label: 'PDDikti Kemdikbud', url: 'https://pddikti.kemdikbud.go.id/' },
+          { label: 'SIAPkerja Kemnaker', url: 'https://siapkerja.kemnaker.go.id/' }
         ],
         clusters: structuredClone(DEFAULT_CLUSTERS)
       },
@@ -1065,7 +1367,7 @@
         openQuestion: DEFAULT_OPEN_Q
       },
       activityLogs: [
-        { activity:'Inisialisasi Sistem', detail:'Platform ArahMasaDepanku aktif (Focused Vibrant Tactile).', actor:'Sistem', time: formatTime(new Date()) }
+        { activity: 'Inisialisasi Sistem', detail: 'Platform ArahMasaDepanku aktif (Focused Vibrant Tactile).', actor: 'Sistem', time: formatTime(new Date()) }
       ],
       draft: null
     };
@@ -1073,13 +1375,13 @@
     let confirmResolver = null;
 
     function escapeHtml(v) {
-      return String(v ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#039;');
+      return String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#039;');
     }
     function formatTime(d) {
       const dt = d ? new Date(d) : new Date();
       if (isNaN(dt.getTime())) return '-';
       const p = n => String(n).padStart(2, '0');
-      return `${p(dt.getDate())}-${p(dt.getMonth()+1)}-${dt.getFullYear()} ${p(dt.getHours())}:${p(dt.getMinutes())}`;
+      return `${p(dt.getDate())}-${p(dt.getMonth() + 1)}-${dt.getFullYear()} ${p(dt.getHours())}:${p(dt.getMinutes())}`;
     }
 
     function createEmptyDraft() {
@@ -1087,7 +1389,7 @@
         consent: false,
         videoNote: '',
         riasecAnswers: {},
-        riasecScores: { R:0, I:0, A:0, S:0, E:0, C:0 },
+        riasecScores: { R: 0, I: 0, A: 0, S: 0, E: 0, C: 0 },
         topRiasec: [],
         strengths: [],
         growthTargets: [],
@@ -1096,15 +1398,15 @@
         favoriteClusters: [],
         clusterReflections: {},
         alternatives: [
-          { field:'', reason:'' },
-          { field:'', reason:'' },
-          { field:'', reason:'' }
+          { field: '', reason: '' },
+          { field: '', reason: '' },
+          { field: '', reason: '' }
         ],
         careerGoal: '',
         actionChecklist: [
-          { text:'Mencari informasi resmi program studi / pekerjaan di SNPMB, PDDikti, atau SIAPkerja', done:false },
-          { text:'Melatih 1 keterampilan dasar yang ingin dikembangkan', done:false },
-          { text:'Menjadwalkan diskusi rencana karier bersama Guru BK', done:false }
+          { text: 'Mencari informasi resmi program studi / pekerjaan di SNPMB, PDDikti, atau SIAPkerja', done: false },
+          { text: 'Melatih 1 keterampilan dasar yang ingin dikembangkan', done: false },
+          { text: 'Menjadwalkan diskusi rencana karier bersama Guru BK', done: false }
         ],
         reviewDate: '',
         readinessAnswers: {},
@@ -1177,7 +1479,7 @@
         consent: true,
         videoNote: cap.videoNote || '',
         riasecAnswers: cap.riasecAnswers || {},
-        riasecScores: r.riasec_scores || { R:0, I:0, A:0, S:0, E:0, C:0 },
+        riasecScores: r.riasec_scores || { R: 0, I: 0, A: 0, S: 0, E: 0, C: 0 },
         topRiasec: Array.isArray(r.top_riasec) ? r.top_riasec : [],
         strengths: Array.isArray(cap.strengths) ? cap.strengths : [],
         growthTargets: Array.isArray(cap.growthTargets) ? cap.growthTargets : [],
@@ -1185,7 +1487,7 @@
         proudStory: cap.proudStory || '',
         favoriteClusters: Array.isArray(r.explored_clusters) ? r.explored_clusters : [],
         clusterReflections: cap.clusterReflections || {},
-        alternatives: Array.isArray(plan.alternatives) && plan.alternatives.length === 3 ? plan.alternatives : [{ field:'', reason:'' }, { field:'', reason:'' }, { field:'', reason:'' }],
+        alternatives: Array.isArray(plan.alternatives) && plan.alternatives.length === 3 ? plan.alternatives : [{ field: '', reason: '' }, { field: '', reason: '' }, { field: '', reason: '' }],
         careerGoal: plan.careerGoal || '',
         actionChecklist: Array.isArray(plan.actionChecklist) ? plan.actionChecklist : [],
         reviewDate: plan.reviewDate || '',
@@ -1378,13 +1680,13 @@
       if (sb) {
         try {
           await sb.from(SUPABASE_CONFIG.tables.logs).insert({
-            id: `log_${Date.now()}_${Math.random().toString(36).slice(2,6)}`,
+            id: `log_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
             action: activity,
             detail,
             actor: actor || 'Sistem',
             created_at: nowIso
           });
-        } catch (_) {}
+        } catch (_) { }
       }
     }
 
@@ -1401,7 +1703,7 @@
       if (state.activityLogs.length > 60) state.activityLogs.pop();
       saveLocal();
       if (isSupabaseConfigured()) {
-        try { await supabaseRequest(SUPABASE_CONFIG.tables.logs, 'POST', entry); } catch (_) {}
+        try { await supabaseRequest(SUPABASE_CONFIG.tables.logs, 'POST', entry); } catch (_) { }
       }
     }
 
@@ -1433,7 +1735,7 @@
         pieces.forEach(p => {
           p.x += p.vx; p.y += p.vy; p.rot += p.vrot;
           ctx.save(); ctx.translate(p.x, p.y); ctx.rotate((p.rot * Math.PI) / 180);
-          ctx.fillStyle = p.color; ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h); ctx.restore();
+          ctx.fillStyle = p.color; ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); ctx.restore();
         });
         f++;
         if (f < 120) requestAnimationFrame(loop);
@@ -1577,11 +1879,11 @@
 
     function openAuthModal(role = 'siswa') {
       populateSchoolSelect();
-      ['stLoginNis','stLoginPass','stRegNis','stRegName','stRegPass','bkLoginUser','bkLoginPass','admLoginUser','admLoginPass'].forEach(id => {
+      ['stLoginNis', 'stLoginPass', 'stRegNis', 'stRegName', 'stRegPass', 'bkLoginUser', 'bkLoginPass', 'admLoginUser', 'admLoginPass'].forEach(id => {
         const el = document.getElementById(id);
         if (el) { el.value = ''; if (id.toLowerCase().includes('pass')) el.type = 'password'; }
       });
-      ['stLoginErr','stRegErr','bkLoginErr','admLoginErr'].forEach(id => {
+      ['stLoginErr', 'stRegErr', 'bkLoginErr', 'admLoginErr'].forEach(id => {
         const e = document.getElementById(id); if (e) e.classList.add('hidden');
       });
       document.querySelectorAll('#authModal button[aria-label="Lihat kata sandi"]').forEach(b => b.innerHTML = EYE_OPEN_SVG);
@@ -1591,8 +1893,8 @@
     function closeAuthModal() { document.getElementById('authModal').classList.add('hidden'); }
 
     function switchAuthRole(role) {
-      const tabs = { siswa:'authTabSiswa', gurubk:'authTabBk', admin:'authTabAdmin' };
-      const panels = { siswa:'authPanelSiswa', gurubk:'authPanelBk', admin:'authPanelAdmin' };
+      const tabs = { siswa: 'authTabSiswa', gurubk: 'authTabBk', admin: 'authTabAdmin' };
+      const panels = { siswa: 'authPanelSiswa', gurubk: 'authPanelBk', admin: 'authPanelAdmin' };
       Object.entries(tabs).forEach(([k, id]) => {
         const btn = document.getElementById(id);
         if (btn) btn.className = `py-2 rounded-xl font-display text-xs font-bold transition cursor-pointer ${k === role ? 'bg-emeraldPop-500 text-white shadow-xs' : 'text-ocean-500 hover:text-ocean-900'}`;
@@ -1651,15 +1953,42 @@
 
     async function handleStudentRegister(e) {
       e.preventDefault();
-      const nis = document.getElementById('stRegNis').value.trim();
-      const kelas = document.getElementById('stRegKelas').value;
+      const form = e.target;
+
+      const getVal = (ids, fallbackSelector) => {
+        for (const id of ids) {
+          const el = document.getElementById(id);
+          if (el) return el.value.trim();
+        }
+        const fallbackEl = fallbackSelector ? form.querySelector(fallbackSelector) : null;
+        return fallbackEl ? fallbackEl.value.trim() : '';
+      };
+
+      const nis = getVal(['stRegNis'], 'input[id*="nis" i], input[name*="nis" i]');
+      const name = getVal(['stRegName', 'stRegNama'], 'input[id*="name" i], input[id*="nama" i]');
+      const kelas = getVal(['stRegKelas', 'stRegGrade'], 'select[id*="kelas" i], select[id*="grade" i]') || 'X';
+      const school = getVal(['stRegSchool', 'stRegSekolah'], 'select[id*="school" i], input[id*="school" i], select[id*="sekolah" i], input[id*="sekolah" i]')
+        || (state.schools?.[0]?.name || state.schools?.[0] || 'SMA');
+      const password = getVal(['stRegPass', 'stRegPassword', 'stRegPw'], 'input[type="password"]');
+
+      if (!nis || !name || !password) {
+        showToast('Mohon lengkapi NIS, Nama/Inisial, dan Kata Sandi.', 'error');
+        return;
+      }
+
+      if (state.students.some(s => String(s.nis).toLowerCase() === nis.toLowerCase())) {
+        showToast('NIS sudah terdaftar. Silakan gunakan tab Masuk.', 'error');
+        return;
+      }
+
       const st = { id: `st_${nis}`, nis, name, kelas, school, password, created_at: new Date().toISOString() };
       state.students.unshift(st);
       saveLocal();
+
       const sb = getSupabaseClient();
       if (sb) {
         try {
-          await sb.from(SUPABASE_CONFIG.tables.students).upsert({
+          const { error } = await sb.from(SUPABASE_CONFIG.tables.students).upsert({
             id: st.id,
             nis: st.nis,
             name: st.name,
@@ -1668,8 +1997,12 @@
             password: st.password,
             created_at: st.created_at
           }, { onConflict: 'nis' });
-        } catch (_) {}
+          if (error) console.error('Supabase register error:', error);
+        } catch (err) {
+          console.error('Supabase register exception:', err);
+        }
       }
+
       state.currentStudent = st;
       state.currentStep = 1;
       hydrateStudentDraft(st);
@@ -1678,7 +2011,7 @@
       pushLog('Daftar Mandiri Siswa', `${name} (Kelas ${kelas}, ${school}) mendaftar.`, name);
       showToast('Akun berhasil dibuat! Selamat menjelajah.', 'success');
     }
-
+    
     function handleBkLogin(e) {
       e.preventDefault();
       const u = document.getElementById('bkLoginUser').value.trim().toLowerCase();
@@ -1754,9 +2087,9 @@
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             ${EXPLORER_BADGES.map((b, i) => {
-              const has = unlocked.includes(b.id);
-              const isAmber = i % 2 === 1;
-              return `
+        const has = unlocked.includes(b.id);
+        const isAmber = i % 2 === 1;
+        return `
                 <div class="p-4 rounded-2xl border-2 flex items-center gap-3 ${has ? (isAmber ? 'bg-amberPop-50 border-amberPop-200' : 'bg-emeraldPop-50 border-emeraldPop-200') : 'bg-canvas-top border-canvas-border opacity-60'}">
                   <div class="w-11 h-11 rounded-2xl ${has ? (isAmber ? 'bg-amberPop-500 text-white' : 'bg-emeraldPop-500 text-white') : 'bg-canvas-border text-ocean-500'} flex items-center justify-center font-display font-bold text-base shrink-0">${has ? '★' : (i + 1)}</div>
                   <div>
@@ -1765,7 +2098,7 @@
                   </div>
                 </div>
               `;
-            }).join('')}
+      }).join('')}
           </div>
         </div>
       `);
@@ -1787,7 +2120,7 @@
     function renderStudentShell() {
       const st = state.currentStudent;
       if (st) {
-        const initials = st.name.split(' ').map(w => w[0]).join('').slice(0,2).toUpperCase() || 'SW';
+        const initials = st.name.split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase() || 'SW';
         document.getElementById('studentAvatar').textContent = initials;
         document.getElementById('studentHeaderName').textContent = st.name;
         document.getElementById('studentHeaderSub').textContent = `Kelas ${st.kelas} · ${st.school}`;
@@ -1805,10 +2138,9 @@
         const active = q.num === state.currentStep;
         const done = (state.draft?.badges || []).includes(`b${q.num}`);
         return `
-          <button onclick="goToStep(${q.num})" class="shrink-0 flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl font-display text-xs font-semibold border-2 transition cursor-pointer ${
-            active
-              ? 'bg-emeraldPop-500 text-white border-emeraldPop-700 shadow-[0_3px_0_#047857]'
-              : done
+          <button onclick="goToStep(${q.num})" class="shrink-0 flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl font-display text-xs font-semibold border-2 transition cursor-pointer ${active
+            ? 'bg-emeraldPop-500 text-white border-emeraldPop-700 shadow-[0_3px_0_#047857]'
+            : done
               ? 'bg-amberPop-50 text-amberPop-700 border-amberPop-200 hover:bg-amberPop-100'
               : 'bg-white text-ocean-500 border-canvas-border hover:border-emeraldPop-500'
           }">
@@ -1820,7 +2152,7 @@
       }).join('');
 
       const view = document.getElementById('studentStepView');
-      const map = { 1:renderStep1, 2:renderStep2, 3:renderStep3, 4:renderStep4, 5:renderStep5, 6:renderStep6, 7:renderStep7 };
+      const map = { 1: renderStep1, 2: renderStep2, 3: renderStep3, 4: renderStep4, 5: renderStep5, 6: renderStep6, 7: renderStep7 };
       view.innerHTML = (map[state.currentStep] || renderStep1)();
     }
 
@@ -1895,24 +2227,24 @@
     }
 
     function recomputeRiasec() {
-      const scores = { R:0, I:0, A:0, S:0, E:0, C:0 };
+      const scores = { R: 0, I: 0, A: 0, S: 0, E: 0, C: 0 };
       RIASEC_ITEMS.forEach(it => { scores[it.dim] += Number(state.draft.riasecAnswers[it.id] || 0); });
       state.draft.riasecScores = scores;
       if (Object.keys(state.draft.riasecAnswers).length > 0) {
-        state.draft.topRiasec = Object.entries(scores).sort((a,b) => b[1] - a[1]).slice(0, 3).map(x => x[0]);
+        state.draft.topRiasec = Object.entries(scores).sort((a, b) => b[1] - a[1]).slice(0, 3).map(x => x[0]);
       }
     }
 
     function buildRiasecRadarSvg(scores, size = 240) {
       const cx = size / 2, cy = size / 2, maxR = size * 0.36;
-      const dims = ['R','I','A','S','E','C'];
+      const dims = ['R', 'I', 'A', 'S', 'E', 'C'];
       const pt = (idx, ratio) => {
         const ang = (-90 + idx * 60) * (Math.PI / 180);
         return [cx + Math.cos(ang) * maxR * ratio, cy + Math.sin(ang) * maxR * ratio];
       };
       const gridPolys = [0.25, 0.5, 0.75, 1].map(r => {
         const pts = dims.map((_, i) => pt(i, r).join(',')).join(' ');
-        return `<polygon points="${pts}" fill="${r===1?'#E6F9F2':'none'}" stroke="#D5E8E2" stroke-width="1.5"/>`;
+        return `<polygon points="${pts}" fill="${r === 1 ? '#E6F9F2' : 'none'}" stroke="#D5E8E2" stroke-width="1.5"/>`;
       }).join('');
       const axes = dims.map((d, i) => {
         const [x2, y2] = pt(i, 1);
@@ -1945,15 +2277,15 @@
           <div class="tactile-card p-4 flex items-center justify-between gap-4">
             <span class="font-display text-xs sm:text-sm font-bold text-ocean-900">Progres Refleksi: ${answered}/12</span>
             <div class="flex-1 h-3 rounded-full bg-emeraldPop-50 border border-canvas-border overflow-hidden">
-              <div class="h-full bg-emeraldPop-500 rounded-full transition-all duration-300" style="width:${Math.round((answered/12)*100)}%"></div>
+              <div class="h-full bg-emeraldPop-500 rounded-full transition-all duration-300" style="width:${Math.round((answered / 12) * 100)}%"></div>
             </div>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             ${RIASEC_ITEMS.map((item, idx) => {
-              const m = RIASEC_META[item.dim];
-              const cur = Number(d.riasecAnswers[item.id] || 0);
-              return `
+        const m = RIASEC_META[item.dim];
+        const cur = Number(d.riasecAnswers[item.id] || 0);
+        return `
                 <div class="tactile-card p-4 space-y-3" style="background:${m.tint}">
                   <div class="flex items-center justify-between">
                     <span class="px-3 py-0.5 rounded-full font-display text-[11px] font-bold text-white" style="background:${m.color}">${m.code} · ${m.name}</span>
@@ -1961,14 +2293,14 @@
                   </div>
                   <p class="text-sm font-bold text-ocean-900 leading-snug">${item.text}</p>
                   <div class="grid grid-cols-4 gap-2 pt-1">
-                    ${[1,2,3,4].map(val => {
-                      const active = cur === val;
-                      return `<button type="button" onclick="setRiasecAnswer('${item.id}', ${val})" class="btn-3d py-2 text-xs ${active ? 'btn-emerald' : 'btn-white'}">${val}</button>`;
-                    }).join('')}
+                    ${[1, 2, 3, 4].map(val => {
+          const active = cur === val;
+          return `<button type="button" onclick="setRiasecAnswer('${item.id}', ${val})" class="btn-3d py-2 text-xs ${active ? 'btn-emerald' : 'btn-white'}">${val}</button>`;
+        }).join('')}
                   </div>
                 </div>
               `;
-            }).join('')}
+      }).join('')}
           </div>
 
           <!-- Radar Hexagon & Top 3 -->
@@ -1978,9 +2310,9 @@
               <div class="md:col-span-5">${buildRiasecRadarSvg(d.riasecScores, 240)}</div>
               <div class="md:col-span-7 space-y-3">
                 ${Object.values(RIASEC_META).map(m => {
-                  const sc = d.riasecScores[m.code] || 0;
-                  const pct = Math.round((sc / 8) * 100);
-                  return `
+        const sc = d.riasecScores[m.code] || 0;
+        const pct = Math.round((sc / 8) * 100);
+        return `
                     <div class="space-y-1">
                       <div class="flex justify-between text-xs font-bold">
                         <span class="text-ocean-900">${m.code} — ${m.name}</span>
@@ -1991,22 +2323,22 @@
                       </div>
                     </div>
                   `;
-                }).join('')}
+      }).join('')}
               </div>
             </div>
 
             ${answered >= 4 ? `
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
                 ${d.topRiasec.map((c, i) => {
-                  const m = RIASEC_META[c];
-                  return `
+        const m = RIASEC_META[c];
+        return `
                     <div class="p-4 rounded-2xl border-2 border-canvas-border space-y-1" style="background:${m.tint}">
-                      <span class="px-2.5 py-0.5 rounded-full font-display text-[11px] font-bold text-white" style="background:${i===0?'#0EA57A':i===1?'#F59E0B':'#0F2A3D'}">Kecenderungan #${i + 1}</span>
+                      <span class="px-2.5 py-0.5 rounded-full font-display text-[11px] font-bold text-white" style="background:${i === 0 ? '#0EA57A' : i === 1 ? '#F59E0B' : '#0F2A3D'}">Kecenderungan #${i + 1}</span>
                       <div class="font-display text-base font-bold text-ocean-900">${m.code} · ${m.name}</div>
                       <p class="text-xs font-semibold text-ocean-500">${m.desc}</p>
                     </div>
                   `;
-                }).join('')}
+      }).join('')}
               </div>
               <div class="p-4 rounded-2xl bg-emeraldPop-50 border-2 border-emeraldPop-200 text-xs font-bold text-emeraldPop-700 leading-relaxed">
                 Catatan Positif: Profil ini adalah gambaran awal minatmu saat ini, bukan label permanen. Kamu tetap bebas mengeksplorasi berbagai bidang!
@@ -2063,9 +2395,9 @@
             </div>
             <div class="flex flex-wrap gap-2">
               ${allStrengths.map(s => {
-                const on = d.strengths.includes(s);
-                return `<button type="button" onclick="toggleSkillChip('strengths','${escapeHtml(s)}')" class="btn-3d px-3.5 py-2 text-xs ${on ? 'btn-emerald' : 'btn-white'}">${on ? '✓ ' : '+ '}${escapeHtml(s)}</button>`;
-              }).join('')}
+        const on = d.strengths.includes(s);
+        return `<button type="button" onclick="toggleSkillChip('strengths','${escapeHtml(s)}')" class="btn-3d px-3.5 py-2 text-xs ${on ? 'btn-emerald' : 'btn-white'}">${on ? '✓ ' : '+ '}${escapeHtml(s)}</button>`;
+      }).join('')}
             </div>
             <div class="flex gap-2">
               <input id="customStrInp" type="text" placeholder="Tambah kemampuan lain..." class="flex-1 px-3.5 py-2 text-xs tactile-input" />
@@ -2085,9 +2417,9 @@
             </div>
             <div class="flex flex-wrap gap-2">
               ${allGrowths.map(g => {
-                const on = d.growthTargets.includes(g);
-                return `<button type="button" onclick="toggleSkillChip('growthTargets','${escapeHtml(g)}')" class="btn-3d px-3.5 py-2 text-xs ${on ? 'btn-amber' : 'btn-white'}">${on ? '✓ ' : '+ '}${escapeHtml(g)}</button>`;
-              }).join('')}
+        const on = d.growthTargets.includes(g);
+        return `<button type="button" onclick="toggleSkillChip('growthTargets','${escapeHtml(g)}')" class="btn-3d px-3.5 py-2 text-xs ${on ? 'btn-amber' : 'btn-white'}">${on ? '✓ ' : '+ '}${escapeHtml(g)}</button>`;
+      }).join('')}
             </div>
             <div class="flex gap-2">
               <input id="customGroInp" type="text" placeholder="Tambah target keterampilan..." class="flex-1 px-3.5 py-2 text-xs tactile-input" />
@@ -2103,8 +2435,8 @@
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
               ${CORE_VALUES.map(v => {
-                const on = d.coreValues.includes(v.id);
-                return `
+        const on = d.coreValues.includes(v.id);
+        return `
                   <button type="button" onclick="toggleCoreValue('${escapeHtml(v.id)}')" class="p-4 rounded-2xl border-2 text-left transition cursor-pointer ${on ? 'bg-emeraldPop-50 border-emeraldPop-500 shadow-[0_4px_0_#0EA57A]' : 'bg-white border-canvas-border hover:border-emeraldPop-500'}">
                     <div class="flex items-center justify-between">
                       <span class="font-display text-sm font-bold text-ocean-900">${v.id}</span>
@@ -2113,7 +2445,7 @@
                     <div class="text-xs font-semibold text-ocean-500 mt-1 leading-relaxed">${v.desc}</div>
                   </button>
                 `;
-              }).join('')}
+      }).join('')}
             </div>
           </div>
 
@@ -2134,7 +2466,7 @@
     function openClusterDetail(id) {
       const cl = state.materials.clusters.find(c => c.id === id);
       if (!cl) return;
-      const ref = (state.draft.clusterReflections && state.draft.clusterReflections[id]) || { q1:'', q2:'', q3:'', q4:'' };
+      const ref = (state.draft.clusterReflections && state.draft.clusterReflections[id]) || { q1: '', q2: '', q3: '', q4: '' };
       openGenericModal(`
         <div class="space-y-4">
           <div>
@@ -2184,12 +2516,12 @@
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             ${state.materials.clusters.map(cl => {
-              const fav = d.favoriteClusters.includes(cl.id);
-              const rArr = Array.isArray(cl.riasec) ? cl.riasec : [cl.riasec];
-              const match = d.topRiasec.some(t => rArr.includes(t));
-              const hasRef = Boolean(d.clusterReflections && d.clusterReflections[cl.id] && d.clusterReflections[cl.id].q1);
-              const tintBg = cl.tone === 'amber' ? 'bg-amberPop-50/70' : cl.tone === 'emerald' ? 'bg-emeraldPop-50/70' : 'bg-white';
-              return `
+        const fav = d.favoriteClusters.includes(cl.id);
+        const rArr = Array.isArray(cl.riasec) ? cl.riasec : [cl.riasec];
+        const match = d.topRiasec.some(t => rArr.includes(t));
+        const hasRef = Boolean(d.clusterReflections && d.clusterReflections[cl.id] && d.clusterReflections[cl.id].q1);
+        const tintBg = cl.tone === 'amber' ? 'bg-amberPop-50/70' : cl.tone === 'emerald' ? 'bg-emeraldPop-50/70' : 'bg-white';
+        return `
                 <div class="tactile-card tactile-card-hover p-5 flex flex-col justify-between gap-4 ${tintBg} ${fav ? 'border-amberPop-500' : ''}">
                   <div class="space-y-2.5">
                     <div class="flex items-start justify-between gap-2">
@@ -2213,7 +2545,7 @@
                   </button>
                 </div>
               `;
-            }).join('')}
+      }).join('')}
           </div>
 
           <div class="tactile-card p-5 flex flex-wrap items-center justify-between gap-3">
@@ -2255,9 +2587,9 @@
           <div class="tactile-card p-6 space-y-4">
             <h2 class="font-display text-lg font-bold text-ocean-900">1. Bandingkan 2–3 Alternatif Bidang</h2>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-              ${[0,1,2].map(i => `
-                <div class="p-4 rounded-2xl ${i===1?'bg-amberPop-50/70 border-amberPop-200':'bg-emeraldPop-50/70 border-emeraldPop-200'} border-2 space-y-2.5">
-                  <div class="font-display text-xs font-bold ${i===1?'text-amberPop-700':'text-emeraldPop-700'}">Alternatif ${i + 1}${i === 2 ? ' (Opsional)' : ''}</div>
+              ${[0, 1, 2].map(i => `
+                <div class="p-4 rounded-2xl ${i === 1 ? 'bg-amberPop-50/70 border-amberPop-200' : 'bg-emeraldPop-50/70 border-emeraldPop-200'} border-2 space-y-2.5">
+                  <div class="font-display text-xs font-bold ${i === 1 ? 'text-amberPop-700' : 'text-emeraldPop-700'}">Alternatif ${i + 1}${i === 2 ? ' (Opsional)' : ''}</div>
                   <input type="text" value="${escapeHtml(d.alternatives[i].field)}" oninput="state.draft.alternatives[${i}].field=this.value; unlockBadge('b5');" placeholder="Bidang / Program studi" class="w-full px-3 py-2 text-xs tactile-input" />
                   <textarea rows="2" oninput="state.draft.alternatives[${i}].reason=this.value" placeholder="Alasan mempertimbangkan bidang ini..." class="w-full p-2.5 text-xs tactile-input">${escapeHtml(d.alternatives[i].reason)}</textarea>
                 </div>
@@ -2319,7 +2651,7 @@
       if (sb) {
         try {
           await sb.from(SUPABASE_CONFIG.tables.submissions).upsert(mapLocalSubmissionToDb(state.currentStudent, payload), { onConflict: 'id' });
-        } catch (_) {}
+        } catch (_) { }
       }
       await pushLog('Simpan Eksplorasi & Kuesioner', `${state.currentStudent.name} menyimpan seluruh jawaban.`, state.currentStudent.name);
       triggerConfetti();
@@ -2347,9 +2679,9 @@
                 <div class="text-sm font-bold text-ocean-900">${i + 1}. ${escapeHtml(q.text)}</div>
                 <div class="flex flex-wrap gap-2">
                   ${q.options.map(opt => {
-                    const on = d.readinessAnswers[q.id] === opt;
-                    return `<button type="button" onclick="setReadinessAns('${escapeHtml(q.id)}','${escapeHtml(opt)}')" class="btn-3d px-3.5 py-1.5 text-xs ${on ? 'btn-emerald' : 'btn-white'}">${escapeHtml(opt)}</button>`;
-                  }).join('')}
+        const on = d.readinessAnswers[q.id] === opt;
+        return `<button type="button" onclick="setReadinessAns('${escapeHtml(q.id)}','${escapeHtml(opt)}')" class="btn-3d px-3.5 py-1.5 text-xs ${on ? 'btn-emerald' : 'btn-white'}">${escapeHtml(opt)}</button>`;
+      }).join('')}
                 </div>
               </div>
             `).join('')}
@@ -2366,18 +2698,18 @@
             </div>
             <div class="space-y-2.5">
               ${state.config.responseItems.map((txt, idx) => {
-                const cur = Number(d.responseAnswers[idx] || 0);
-                return `
+        const cur = Number(d.responseAnswers[idx] || 0);
+        return `
                   <div class="p-3.5 rounded-2xl bg-canvas-top border-2 border-canvas-border flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <div class="text-xs sm:text-sm font-bold text-ocean-900">${idx + 1}. ${escapeHtml(txt)}</div>
                     <div class="flex items-center gap-1.5 shrink-0">
-                      ${[1,2,3,4].map(n => `
+                      ${[1, 2, 3, 4].map(n => `
                         <button type="button" onclick="setResponseAns(${idx},${n})" class="btn-3d w-10 h-10 text-xs ${cur === n ? 'btn-amber' : 'btn-white'}">${n}</button>
                       `).join('')}
                     </div>
                   </div>
                 `;
-              }).join('')}
+      }).join('')}
             </div>
 
             <div class="pt-2 space-y-1.5">
@@ -2396,7 +2728,7 @@
 
     /* --- LANGKAH 7: PASPOR MASA DEPAN & KONSULTASI GURU BK --- */
     function renderStep7() {
-      const st = state.currentStudent || { name:'-', kelas:'-', school:'-', nis:'-' };
+      const st = state.currentStudent || { name: '-', kelas: '-', school: '-', nis: '-' };
       const d = state.draft;
       recomputeRiasec();
       const topLabels = d.topRiasec.length ? d.topRiasec.map(c => `${c} (${RIASEC_META[c].name})`).join(', ') : 'Belum diisi';
@@ -2449,12 +2781,12 @@
               <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-semibold">
                 <div class="p-4 rounded-2xl bg-canvas-top border-2 border-canvas-border space-y-1.5">
                   <div class="font-display text-sm font-bold text-ocean-900">Alternatif Rencana Masa Depan</div>
-                  ${d.alternatives.filter(a=>a.field).map((a,i)=>`<div><strong>${i+1}. ${escapeHtml(a.field)}</strong> — ${escapeHtml(a.reason || '-')}</div>`).join('') || '<div class="text-ocean-500">Belum diisi.</div>'}
+                  ${d.alternatives.filter(a => a.field).map((a, i) => `<div><strong>${i + 1}. ${escapeHtml(a.field)}</strong> — ${escapeHtml(a.reason || '-')}</div>`).join('') || '<div class="text-ocean-500">Belum diisi.</div>'}
                   <div class="pt-1 text-ocean-500"><strong>Tujuan:</strong> ${escapeHtml(d.careerGoal || '—')}</div>
                 </div>
                 <div class="p-4 rounded-2xl bg-canvas-top border-2 border-canvas-border space-y-1.5">
                   <div class="font-display text-sm font-bold text-ocean-900">Checklist Langkah 1–3 Bulan</div>
-                  ${d.actionChecklist.map(it=>`<div class="text-ocean-500">${it.done ? '✓' : '○'} ${escapeHtml(it.text)}</div>`).join('')}
+                  ${d.actionChecklist.map(it => `<div class="text-ocean-500">${it.done ? '✓' : '○'} ${escapeHtml(it.text)}</div>`).join('')}
                   <div class="pt-1 text-ocean-500"><strong>Target Tinjau Ulang:</strong> ${escapeHtml(d.reviewDate || '—')}</div>
                 </div>
               </div>
@@ -2502,22 +2834,21 @@
       state.bkTab = tab;
       document.querySelectorAll('.bk-nav-btn').forEach(btn => {
         const active = btn.getAttribute('data-bk-tab') === tab;
-        btn.className = `bk-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer ${
-          active ? 'bg-emeraldPop-500 text-white shadow-[0_4px_0_#047857]' : 'text-ocean-500 hover:bg-emeraldPop-50 hover:text-ocean-900'
-        }`;
+        btn.className = `bk-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer ${active ? 'bg-emeraldPop-500 text-white shadow-[0_4px_0_#047857]' : 'text-ocean-500 hover:bg-emeraldPop-50 hover:text-ocean-900'
+          }`;
       });
       renderBkView();
     }
 
     function renderBkView() {
       const view = document.getElementById('bkView');
-      const map = { ringkasan:renderBkRingkasan, siswa:renderBkSiswa, hasil:renderBkHasil, materi:renderBkMateri, statistik:renderBkStatistik };
+      const map = { ringkasan: renderBkRingkasan, siswa: renderBkSiswa, hasil: renderBkHasil, materi: renderBkMateri, statistik: renderBkStatistik };
       view.innerHTML = (map[state.bkTab] || renderBkRingkasan)();
     }
 
     function renderBkRingkasan() {
       let sum = 0, cnt = 0;
-      const dist = { R:0, I:0, A:0, S:0, E:0, C:0 };
+      const dist = { R: 0, I: 0, A: 0, S: 0, E: 0, C: 0 };
       state.submissions.forEach(s => {
         (s.responseAnswers || []).forEach(v => { if (v > 0) { sum += Number(v); cnt++; } });
         if (Array.isArray(s.topRiasec) && s.topRiasec[0] && dist[s.topRiasec[0]] !== undefined) dist[s.topRiasec[0]]++;
@@ -2542,7 +2873,7 @@
               ${Object.values(RIASEC_META).map(m => `
                 <div class="space-y-1">
                   <div class="flex justify-between text-xs font-bold"><span>${m.code} — ${m.name}</span><span>${dist[m.code]} siswa</span></div>
-                  <div class="h-3 rounded-full bg-emeraldPop-50 border border-canvas-border overflow-hidden"><div class="h-full rounded-full transition-all duration-500" style="width:${Math.round((dist[m.code]/maxD)*100)}%; background:${m.color}"></div></div>
+                  <div class="h-3 rounded-full bg-emeraldPop-50 border border-canvas-border overflow-hidden"><div class="h-full rounded-full transition-all duration-500" style="width:${Math.round((dist[m.code] / maxD) * 100)}%; background:${m.color}"></div></div>
                 </div>
               `).join('')}
             </div>
@@ -2561,7 +2892,7 @@
         try {
           await sb.from(SUPABASE_CONFIG.tables.submissions).delete().eq('student_nis', nis);
           await sb.from(SUPABASE_CONFIG.tables.students).delete().eq('nis', nis);
-        } catch (_) {}
+        } catch (_) { }
       }
       await pushLog('Hapus Akun Siswa', `Menghapus akun siswa dengan NIS ${nis}.`, state.currentBk?.name || 'Guru BK');
       renderBkView(); showToast('Akun siswa dihapus.', 'info');
@@ -2580,10 +2911,10 @@
             <div class="flex flex-wrap gap-2">
               <input type="text" value="${escapeHtml(state.bkSearch)}" oninput="state.bkSearch=this.value; renderBkView();" placeholder="Cari nama / NIS..." class="px-3 py-1.5 text-xs tactile-input" />
               <select onchange="state.bkClassFilter=this.value; renderBkView();" class="px-3 py-1.5 text-xs tactile-input">
-                <option value="ALL" ${state.bkClassFilter==='ALL'?'selected':''}>Semua Kelas</option>
-                <option value="X" ${state.bkClassFilter==='X'?'selected':''}>Kelas X</option>
-                <option value="XI" ${state.bkClassFilter==='XI'?'selected':''}>Kelas XI</option>
-                <option value="XII" ${state.bkClassFilter==='XII'?'selected':''}>Kelas XII</option>
+                <option value="ALL" ${state.bkClassFilter === 'ALL' ? 'selected' : ''}>Semua Kelas</option>
+                <option value="X" ${state.bkClassFilter === 'X' ? 'selected' : ''}>Kelas X</option>
+                <option value="XI" ${state.bkClassFilter === 'XI' ? 'selected' : ''}>Kelas XI</option>
+                <option value="XII" ${state.bkClassFilter === 'XII' ? 'selected' : ''}>Kelas XII</option>
               </select>
             </div>
           </div>
@@ -2614,7 +2945,7 @@
     }
 
     function openBkDetailModal(nis) {
-      const st = state.students.find(s => s.nis === nis) || { nis, name:'-', kelas:'-', school:'-' };
+      const st = state.students.find(s => s.nis === nis) || { nis, name: '-', kelas: '-', school: '-' };
       const sub = state.submissions.find(s => s.nis === nis);
       if (!sub) return;
       openGenericModal(`
@@ -2626,23 +2957,23 @@
           <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
             <div class="sm:col-span-5">${buildRiasecRadarSvg(sub.riasecScores || {}, 175)}</div>
             <div class="sm:col-span-7 space-y-2 text-xs">
-              <div class="p-3 rounded-xl bg-emeraldPop-50 border border-emeraldPop-200"><strong>Top RIASEC:</strong> ${(sub.topRiasec||[]).join(' · ') || '—'}</div>
-              <div class="p-3 rounded-xl bg-canvas-top border border-canvas-border"><strong>Kekuatan:</strong> ${(sub.strengths||[]).join(', ') || '—'}</div>
-              <div class="p-3 rounded-xl bg-amberPop-50 border border-amberPop-200"><strong>Nilai Pribadi:</strong> ${(sub.coreValues||[]).join(', ') || '—'}</div>
+              <div class="p-3 rounded-xl bg-emeraldPop-50 border border-emeraldPop-200"><strong>Top RIASEC:</strong> ${(sub.topRiasec || []).join(' · ') || '—'}</div>
+              <div class="p-3 rounded-xl bg-canvas-top border border-canvas-border"><strong>Kekuatan:</strong> ${(sub.strengths || []).join(', ') || '—'}</div>
+              <div class="p-3 rounded-xl bg-amberPop-50 border border-amberPop-200"><strong>Nilai Pribadi:</strong> ${(sub.coreValues || []).join(', ') || '—'}</div>
             </div>
           </div>
           <div class="p-3.5 rounded-xl bg-canvas-top border border-canvas-border text-xs space-y-1">
             <div class="font-display font-bold text-ocean-900">Rencana Masa Depan:</div>
-            ${(sub.alternatives||[]).filter(a=>a.field).map((a,i)=>`<div>${i+1}. <strong>${escapeHtml(a.field)}</strong> — ${escapeHtml(a.reason)}</div>`).join('') || '<div>—</div>'}
+            ${(sub.alternatives || []).filter(a => a.field).map((a, i) => `<div>${i + 1}. <strong>${escapeHtml(a.field)}</strong> — ${escapeHtml(a.reason)}</div>`).join('') || '<div>—</div>'}
             <div><strong>Tujuan:</strong> ${escapeHtml(sub.careerGoal || '—')}</div>
           </div>
           <div class="p-3.5 rounded-xl bg-canvas-top border border-canvas-border text-xs space-y-1">
             <div class="font-display font-bold text-ocean-900">Kuesioner Kesiapan (7 Item):</div>
-            ${state.config.readiness.map((q,i)=>`<div>${i+1}. ${escapeHtml(q.text)} → <strong class="text-emeraldPop-700">${escapeHtml((sub.readinessAnswers||{})[q.id] || '—')}</strong></div>`).join('')}
+            ${state.config.readiness.map((q, i) => `<div>${i + 1}. ${escapeHtml(q.text)} → <strong class="text-emeraldPop-700">${escapeHtml((sub.readinessAnswers || {})[q.id] || '—')}</strong></div>`).join('')}
           </div>
           <div class="p-3.5 rounded-xl bg-amberPop-50 border border-amberPop-200 text-xs space-y-1">
             <div class="font-display font-bold text-ocean-900">Angket Respons (10 Item) &amp; Saran Terbuka:</div>
-            <div>Skor: ${(sub.responseAnswers||[]).join(', ')}</div>
+            <div>Skor: ${(sub.responseAnswers || []).join(', ')}</div>
             <div><strong>Saran:</strong> ${escapeHtml(sub.openFeedback || '—')}</div>
           </div>
         </div>
@@ -2650,11 +2981,11 @@
     }
 
     function exportBkCsv() {
-      const headers = ['NIS','Nama','Kelas','Top_RIASEC','Kekuatan','Nilai_Pribadi','Tujuan','Saran_Terbuka','Waktu'];
+      const headers = ['NIS', 'Nama', 'Kelas', 'Top_RIASEC', 'Kekuatan', 'Nilai_Pribadi', 'Tujuan', 'Saran_Terbuka', 'Waktu'];
       const rows = state.submissions.map(sub => {
-        const st = state.students.find(s => s.nis === sub.nis) || { name:'', kelas:'' };
-        return [sub.nis, st.name, st.kelas, (sub.topRiasec||[]).join('-'), (sub.strengths||[]).join('; '), (sub.coreValues||[]).join('; '), sub.careerGoal||'', sub.openFeedback||'', formatTime(sub.updated_at)]
-          .map(v => `"${String(v).replace(/"/g,'""')}"`).join(',');
+        const st = state.students.find(s => s.nis === sub.nis) || { name: '', kelas: '' };
+        return [sub.nis, st.name, st.kelas, (sub.topRiasec || []).join('-'), (sub.strengths || []).join('; '), (sub.coreValues || []).join('; '), sub.careerGoal || '', sub.openFeedback || '', formatTime(sub.updated_at)]
+          .map(v => `"${String(v).replace(/"/g, '""')}"`).join(',');
       });
       const blob = new Blob([[headers.join(','), ...rows].join('\n')], { type: 'text/csv;charset=utf-8;' });
       const a = document.createElement('a');
@@ -2679,18 +3010,18 @@
                 </thead>
                 <tbody class="divide-y divide-canvas-border font-semibold">
                   ${state.submissions.map(sub => {
-                    const st = state.students.find(s => s.nis === sub.nis) || { name: sub.nis, kelas:'-' };
-                    return `
+        const st = state.students.find(s => s.nis === sub.nis) || { name: sub.nis, kelas: '-' };
+        return `
                       <tr>
                         <td class="px-4 py-3"><div class="font-bold text-ocean-900">${escapeHtml(st.name)}</div><div class="text-xs text-ocean-500">Kelas ${escapeHtml(st.kelas)} · ${escapeHtml(sub.nis)}</div></td>
-                        <td class="px-4 py-3"><span class="px-2.5 py-1 rounded-xl bg-emeraldPop-50 border border-emeraldPop-200 text-emeraldPop-700 font-display text-xs font-bold">${(sub.topRiasec||[]).join(' · ') || '—'}</span></td>
+                        <td class="px-4 py-3"><span class="px-2.5 py-1 rounded-xl bg-emeraldPop-50 border border-emeraldPop-200 text-emeraldPop-700 font-display text-xs font-bold">${(sub.topRiasec || []).join(' · ') || '—'}</span></td>
                         <td class="px-4 py-3 text-xs text-ocean-500">${formatTime(sub.updated_at)}</td>
                         <td class="px-4 py-3 text-right whitespace-nowrap">
                           <button onclick="openBkDetailModal('${escapeHtml(sub.nis)}')" class="btn-3d btn-emerald px-3.5 py-1.5 text-xs">Lihat Detail</button>
                         </td>
                       </tr>
                     `;
-                  }).join('')}
+      }).join('')}
                 </tbody>
               </table>
             </div>
@@ -2748,25 +3079,25 @@
             <h1 class="font-display text-lg font-bold text-ocean-900">Statistik Kuesioner Kesiapan (7 Item)</h1>
             <div class="space-y-3">
               ${state.config.readiness.map((q, idx) => {
-                const counts = {};
-                q.options.forEach(o => counts[o] = 0);
-                state.submissions.forEach(s => {
-                  const ans = (s.readinessAnswers || {})[q.id];
-                  if (ans && counts[ans] !== undefined) counts[ans]++;
-                });
-                return `
+        const counts = {};
+        q.options.forEach(o => counts[o] = 0);
+        state.submissions.forEach(s => {
+          const ans = (s.readinessAnswers || {})[q.id];
+          if (ans && counts[ans] !== undefined) counts[ans]++;
+        });
+        return `
                   <div class="p-4 rounded-2xl bg-canvas-top border-2 border-canvas-border space-y-2">
                     <div class="text-xs sm:text-sm font-bold text-ocean-900">${idx + 1}. ${escapeHtml(q.text)}</div>
                     <div class="flex flex-wrap gap-2">
                       ${q.options.map(opt => {
-                        const c = counts[opt] || 0;
-                        const pct = Math.round((c / total) * 100);
-                        return `<span class="px-3 py-1 rounded-xl bg-white border border-canvas-border text-xs font-bold text-ocean-700">${escapeHtml(opt)}: <strong class="text-emeraldPop-600">${c} (${pct}%)</strong></span>`;
-                      }).join('')}
+          const c = counts[opt] || 0;
+          const pct = Math.round((c / total) * 100);
+          return `<span class="px-3 py-1 rounded-xl bg-white border border-canvas-border text-xs font-bold text-ocean-700">${escapeHtml(opt)}: <strong class="text-emeraldPop-600">${c} (${pct}%)</strong></span>`;
+        }).join('')}
                     </div>
                   </div>
                 `;
-              }).join('')}
+      }).join('')}
             </div>
           </div>
 
@@ -2774,20 +3105,20 @@
             <h2 class="font-display text-lg font-bold text-ocean-900">Rata-Rata Angket Respons Pengguna (10 Item · Skala 1–4)</h2>
             <div class="space-y-2.5">
               ${state.config.responseItems.map((txt, idx) => {
-                let s = 0, n = 0;
-                state.submissions.forEach(sub => {
-                  const v = Number((sub.responseAnswers || [])[idx] || 0);
-                  if (v > 0) { s += v; n++; }
-                });
-                const avg = n ? (s / n).toFixed(2) : '0.00';
-                const pct = Math.round((Number(avg) / 4) * 100);
-                return `
+        let s = 0, n = 0;
+        state.submissions.forEach(sub => {
+          const v = Number((sub.responseAnswers || [])[idx] || 0);
+          if (v > 0) { s += v; n++; }
+        });
+        const avg = n ? (s / n).toFixed(2) : '0.00';
+        const pct = Math.round((Number(avg) / 4) * 100);
+        return `
                   <div class="space-y-1">
                     <div class="flex justify-between text-xs font-bold gap-3"><span class="text-ocean-900">${idx + 1}. ${escapeHtml(txt)}</span><span class="text-amberPop-700 shrink-0">${avg}/4</span></div>
                     <div class="h-2.5 rounded-full bg-amberPop-50 border border-amberPop-200 overflow-hidden"><div class="h-full bg-amberPop-500 rounded-full" style="width:${pct}%"></div></div>
                   </div>
                 `;
-              }).join('')}
+      }).join('')}
             </div>
           </div>
         </div>
@@ -2801,16 +3132,15 @@
       state.adminTab = tab;
       document.querySelectorAll('.adm-nav-btn').forEach(btn => {
         const active = btn.getAttribute('data-adm-tab') === tab;
-        btn.className = `adm-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer ${
-          active ? 'bg-amberPop-500 text-white shadow-[0_4px_0_#C47100]' : 'text-ocean-500 hover:bg-amberPop-50 hover:text-ocean-900'
-        }`;
+        btn.className = `adm-nav-btn w-full text-left px-4 py-2.5 rounded-2xl font-display text-sm font-semibold transition cursor-pointer ${active ? 'bg-amberPop-500 text-white shadow-[0_4px_0_#C47100]' : 'text-ocean-500 hover:bg-amberPop-50 hover:text-ocean-900'
+          }`;
       });
       renderAdminView();
     }
 
     function renderAdminView() {
       const view = document.getElementById('adminView');
-      const map = { ringkasan:renderAdminRingkasan, sekolah:renderAdminSekolah, guru:renderAdminGuru, kuesioner:renderAdminKuesioner, pengaturan:renderAdminPengaturan };
+      const map = { ringkasan: renderAdminRingkasan, sekolah: renderAdminSekolah, guru: renderAdminGuru, kuesioner: renderAdminKuesioner, pengaturan: renderAdminPengaturan };
       view.innerHTML = (map[state.adminTab] || renderAdminRingkasan)();
     }
 
@@ -2858,9 +3188,9 @@
       openGenericModal(`
         <h3 class="font-display text-lg font-bold text-ocean-900 mb-3">${ex ? 'Info / Edit Sekolah' : 'Tambah Data Sekolah'}</h3>
         <form onsubmit="saveSchool(event,'${editId}')" class="space-y-3">
-          <div><label class="block text-xs font-bold mb-1">Nama Sekolah SMA</label><input id="mSchName" required value="${escapeHtml(ex?.name||'')}" class="w-full px-3 py-2 text-sm tactile-input" /></div>
-          <div><label class="block text-xs font-bold mb-1">NPSN</label><input id="mSchNpsn" required value="${escapeHtml(ex?.npsn||'')}" class="w-full px-3 py-2 text-sm tactile-input" /></div>
-          <div><label class="block text-xs font-bold mb-1">Kota/Kabupaten</label><input id="mSchCity" required value="${escapeHtml(ex?.city||'')}" class="w-full px-3 py-2 text-sm tactile-input" /></div>
+          <div><label class="block text-xs font-bold mb-1">Nama Sekolah SMA</label><input id="mSchName" required value="${escapeHtml(ex?.name || '')}" class="w-full px-3 py-2 text-sm tactile-input" /></div>
+          <div><label class="block text-xs font-bold mb-1">NPSN</label><input id="mSchNpsn" required value="${escapeHtml(ex?.npsn || '')}" class="w-full px-3 py-2 text-sm tactile-input" /></div>
+          <div><label class="block text-xs font-bold mb-1">Kota/Kabupaten</label><input id="mSchCity" required value="${escapeHtml(ex?.city || '')}" class="w-full px-3 py-2 text-sm tactile-input" /></div>
           <div class="flex justify-end gap-2 pt-2"><button type="button" onclick="closeGenericModal()" class="btn-3d btn-white px-4 py-2 text-xs">Batal</button><button type="submit" class="btn-3d btn-emerald px-5 py-2 text-xs">Simpan</button></div>
         </form>
       `);
@@ -2901,8 +3231,8 @@
           </div>
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             ${state.schools.map(s => {
-              const bkCnt = state.bkAccounts.filter(b => b.school === s.name).length;
-              return `
+        const bkCnt = state.bkAccounts.filter(b => b.school === s.name).length;
+        return `
                 <div class="tactile-card p-5 flex flex-col justify-between gap-4">
                   <div>
                     <div class="flex items-center justify-between">
@@ -2918,7 +3248,7 @@
                   </div>
                 </div>
               `;
-            }).join('')}
+      }).join('')}
           </div>
         </div>
       `;
@@ -2926,18 +3256,18 @@
 
     function openBkAccModal(editId = '') {
       const ex = editId ? state.bkAccounts.find(b => b.id === editId) : null;
-      const opts = state.schools.map(s => `<option value="${escapeHtml(s.name)}" ${ex?.school===s.name?'selected':''}>${escapeHtml(s.name)}</option>`).join('');
+      const opts = state.schools.map(s => `<option value="${escapeHtml(s.name)}" ${ex?.school === s.name ? 'selected' : ''}>${escapeHtml(s.name)}</option>`).join('');
       openGenericModal(`
         <h3 class="font-display text-lg font-bold text-ocean-900 mb-3">${ex ? 'Edit Akun Guru BK' : 'Buat Akun Guru BK'}</h3>
         <form onsubmit="saveBkAcc(event,'${editId}')" class="space-y-3" autocomplete="off">
-          <div><label class="block text-xs font-bold mb-1">Nama Guru BK</label><input id="mBkName" required value="${escapeHtml(ex?.name||'')}" class="w-full px-3 py-2 text-sm tactile-input" /></div>
+          <div><label class="block text-xs font-bold mb-1">Nama Guru BK</label><input id="mBkName" required value="${escapeHtml(ex?.name || '')}" class="w-full px-3 py-2 text-sm tactile-input" /></div>
           <div class="grid grid-cols-2 gap-3">
-            <div><label class="block text-xs font-bold mb-1">Username</label><input id="mBkUser" required value="${escapeHtml(ex?.username||'')}" class="w-full px-3 py-2 text-sm tactile-input" /></div>
-            <div><label class="block text-xs font-bold mb-1">Kata Sandi</label><input id="mBkPass" type="password" required minlength="4" value="${escapeHtml(ex?.password||'')}" class="w-full px-3 py-2 text-sm tactile-input" /></div>
+            <div><label class="block text-xs font-bold mb-1">Username</label><input id="mBkUser" required value="${escapeHtml(ex?.username || '')}" class="w-full px-3 py-2 text-sm tactile-input" /></div>
+            <div><label class="block text-xs font-bold mb-1">Kata Sandi</label><input id="mBkPass" type="password" required minlength="4" value="${escapeHtml(ex?.password || '')}" class="w-full px-3 py-2 text-sm tactile-input" /></div>
           </div>
           <div class="grid grid-cols-2 gap-3">
             <div><label class="block text-xs font-bold mb-1">Sekolah</label><select id="mBkSch" class="w-full px-3 py-2 text-sm tactile-input">${opts}</select></div>
-            <div><label class="block text-xs font-bold mb-1">Status</label><select id="mBkStatus" class="w-full px-3 py-2 text-sm tactile-input"><option value="Aktif" ${!ex||ex.status==='Aktif'?'selected':''}>Aktif</option><option value="Nonaktif" ${ex?.status==='Nonaktif'?'selected':''}>Nonaktif</option></select></div>
+            <div><label class="block text-xs font-bold mb-1">Status</label><select id="mBkStatus" class="w-full px-3 py-2 text-sm tactile-input"><option value="Aktif" ${!ex || ex.status === 'Aktif' ? 'selected' : ''}>Aktif</option><option value="Nonaktif" ${ex?.status === 'Nonaktif' ? 'selected' : ''}>Nonaktif</option></select></div>
           </div>
           <div class="flex justify-end gap-2 pt-2"><button type="button" onclick="closeGenericModal()" class="btn-3d btn-white px-4 py-2 text-xs">Batal</button><button type="submit" class="btn-3d btn-emerald px-5 py-2 text-xs">Simpan</button></div>
         </form>
@@ -2989,7 +3319,7 @@
                       <td class="px-4 py-3 font-bold text-ocean-900">${escapeHtml(a.name)}</td>
                       <td class="px-4 py-3 font-mono text-xs text-ocean-500">${escapeHtml(a.username)}</td>
                       <td class="px-4 py-3 text-ocean-500">${escapeHtml(a.school)}</td>
-                      <td class="px-4 py-3"><span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${a.status==='Aktif'?'bg-emeraldPop-100 text-emeraldPop-700':'bg-red-100 text-[#EF4444]'}">${escapeHtml(a.status)}</span></td>
+                      <td class="px-4 py-3"><span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${a.status === 'Aktif' ? 'bg-emeraldPop-100 text-emeraldPop-700' : 'bg-red-100 text-[#EF4444]'}">${escapeHtml(a.status)}</span></td>
                       <td class="px-4 py-3 text-right space-x-1.5 whitespace-nowrap">
                         <button onclick="openBkAccModal('${a.id}')" class="btn-3d btn-white px-3 py-1 text-xs">Edit</button>
                         <button onclick="deleteBkAcc('${a.id}')" class="btn-3d btn-danger px-3 py-1 text-xs">Hapus</button>
@@ -3123,4 +3453,5 @@
     window.addEventListener('DOMContentLoaded', initApp);
   </script>
 </body>
+
 </html>
